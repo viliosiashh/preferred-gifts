@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>xX_Вика_Xx - MySpace.com - Mozilla Firefox</title>
+  <meta name="description" content="С днём рождения, Вика! Тебе 20, и это твой личный розовый MySpace 2006 года.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23100008'/%3E%3Cpath d='M16 26S6 19.6 6 12.8A4.8 4.8 0 0 1 16 10a4.8 4.8 0 0 1 10 2.8C26 19.6 16 26 16 26z' fill='%23ff4fa3'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="password-gate" class="password-gate">
+    <div class="password-box">
+      <h2>Сайт защищён</h2>
+      <p>Введите пароль, чтобы открыть сайт.</p>
+      <form id="password-form">
+        <input type="password" id="password-input" placeholder="Пароль" autocomplete="off">
+        <button type="submit">Открыть</button>
+      </form>
+      <p id="password-error" class="password-error" hidden>Неверный пароль.</p>
+    </div>
+  </div>
+  <div class="crt" aria-hidden="true"></div>
+
+  <div class="monitor">
+    <div class="browser">
+      <div class="titlebar">
+        <span class="title">xX_Вика_Xx - MySpace.com - Mozilla Firefox</span>
+        <span class="win-btns" aria-hidden="true"><span>_</span><span>□</span><span>✕</span></span>
+      </div>
+
+      <div class="menubar" aria-hidden="true">
+        <span>File</span><span>Edit</span><span>View</span><span>Go</span><span>Bookmarks</span><span>Tools</span><span>Help</span>
+      </div>
+
+      <div class="toolbar" aria-hidden="true">
+        <span class="tool-btn" title="Назад">←</span>
+        <span class="tool-btn dim" title="Вперёд">→</span>
+        <span class="tool-btn" title="Остановить">✕</span>
+        <span class="tool-btn" title="Обновить">⟳</span>
+        <span class="tool-btn tb-extra" title="Домой">⌂</span>
+        <span class="tool-sep"></span>
+        <span class="tool-btn tb-extra" title="Закладки">★</span>
+        <span class="address">
+          <span class="favicon">m</span>
+          <span class="url">http://www.myspace.com/xX_Vika_Xx</span>
+        </span>
+        <button class="go-btn" type="button" data-toast="Страница уже загружена. С днём рождения! ♥">Go</button>
+      </div>
+
+      <div class="bookmarks" aria-hidden="true">
+        <span><b>Getting Started</b> <span class="chev">▼</span></span>
+        <span><b>Latest Headlines</b> <span class="chev">▼</span></span>
+        <span>MySpace.com</span>
+        <span>Yandex</span>
+        <span>X</span>
+      </div>
+
+      <div class="viewport" id="top">
+        <header class="ms-header">
+          <a class="ms-logo" href="#top" aria-label="MySpace — в начало страницы">
+            <span class="my">my</span><span class="space">space</span><sup>®</sup>
+          </a>
+          <nav class="ms-nav" aria-label="Навигация MySpace">
+            <a href="#top">Home</a>
+            <a href="#gallery">Browse</a>
+            <a href="#" data-toast="Поиск по MySpace сломался в 2009-м. Зато твой профиль работает! ♥">Search</a>
+            <a href="#" data-toast="Приглашение отправлено... мысленно ♥">Invite</a>
+            <a href="#" data-toast="Личные сообщения переполнены поздравлениями! 💌">Mail</a>
+            <a href="#" data-toast="Новый пост в блоге: «Мне 20, и я всё ещё я» ♥">Blog</a>
+            <a href="#top8">Favorites</a>
+            <a href="#" data-toast="Форум 2006 года: «Кто ещё не поздравил Вику?»">Forum</a>
+            <a href="#" data-toast="Группа «Никакой кризис нас не сломает» — 20 участников.">Groups</a>
+            <a href="#" data-toast="Событие: День рождения Вики. Явка обязательна!">Events</a>
+            <a href="#gallery">Videos</a>
+            <a href="#music">Music</a>
+            <a href="#" data-toast="Карта сайта: 1. Поздравить Вику. 2. Смотреть фото. 3. Повторить.">Site Map</a>
+          </nav>
+        </header>
+
+        <div class="ms-toolrow">
+          <div class="crumbs">
+            <a href="#top">Getting Started</a>
+            <a href="#" data-toast="Главная новость: Вике исполнилось 20! ★">Latest Headlines</a>
+          </div>
+          <form class="ms-search" id="search-form">
+            <label for="search-input" class="visually-hidden">Поиск</label>
+            <input id="search-input" type="search" placeholder="Поиск в MySpace" autocomplete="off">
+            <button type="submit">Search</button>
+            <button type="button" data-toast="Веб-поиск 2006 года: «Вика день рождения» — 1 результат. Этот сайт! ♥">Web</button>
+          </form>
+        </div>
+
+        <div class="marquee" aria-label="С днём рождения, Вика! Тебе 20!">
+          <div class="marquee-track">
+            <span>☆ ★ ☆ <b>С ДНЁМ РОЖДЕНИЯ, ВИКА!!!</b> ☆ <b>20 ЛЕТ</b> ☆ БУДЬ СЧАСТЛИВА ☆ СИЯЙ ☆ ★ ☆</span>
+            <span aria-hidden="true">☆ ★ ☆ <b>С ДНЁМ РОЖДЕНИЯ, ВИКА!!!</b> ☆ <b>20 ЛЕТ</b> ☆ БУДЬ СЧАСТЛИВА ☆ СИЯЙ ☆ ★ ☆</span>
+          </div>
+        </div>
+
+        <div class="stage">
+          <aside class="rail rail-left" aria-hidden="true">
+            <p class="big">Live<br>Laugh<br>Love</p>
+            <span class="sparkle">✦ ♥ ✦</span>
+            <p>sweet<br>twenty</p>
+            <span class="sparkle">★</span>
+            <p class="tiny">made with love<br>in 2006</p>
+          </aside>
+
+          <main class="profile-col">
+            <div class="profile-head">
+              <h1 class="profile-name">xX_Вика_Xx <span class="spark" aria-hidden="true">✦</span></h1>
+              <p class="tagline">Pink princess <b>♥</b> 20 <b>♥</b> best day ever</p>
+              <div class="head-meta">
+                <span>Last Updated: 08/03/2027</span>
+                <span>Profile Views: 8 080</span>
+                <span class="online"><span class="dot"></span>Online Now!</span>
+              </div>
+            </div>
+
+            <section class="profile-card" aria-label="Карточка профиля">
+              <div class="profile-photo">
+                <img src="photos/01.jpg" alt="Букет розовых тюльпанов в белой вазе на розовом фоне" width="400" height="400">
+                <div class="photo-caption">
+                  <a href="#gallery">View My Pics</a>
+                  <span>|</span>
+                  <a href="#gallery">Videos</a>
+                </div>
+              </div>
+              <div class="profile-info">
+                <p class="info-quote">«самая красивая, самая любимая... и с днём рождения!»</p>
+                <dl class="info-fields">
+                  <dt>Возраст:</dt><dd>20 лет</dd>
+                  <dt>Город:</dt><dd>Россия</dd>
+                  <dt>Last Login:</dt><dd>08/03/2027</dd>
+                  <dt>Статус:</dt><dd><span class="online"><span class="dot"></span>Online Now!</span></dd>
+                </dl>
+                <div class="info-actions">
+                  <button class="btn-2006" type="button" data-toast="Вика добавлена в друзья. Навсегда. ♥">Add to Friends</button>
+                  <button class="btn-2006 ghost" type="button" data-toast="Сообщение отправлено: «С днём рождения!!!» 💌">Send Message</button>
+                  <button class="btn-2006 ghost" type="button" data-toast="Профиль добавлен в избранное ♥">Add to Favorites</button>
+                </div>
+              </div>
+            </section>
+
+            <div class="content-grid">
+              <div>
+                <section class="box" id="about" aria-labelledby="about-title">
+                  <div class="box-head">
+                    <span class="head-title" id="about-title">About Me</span>
+                    <a class="head-link" href="#" data-toast="Редактировать профиль в 2006-м нельзя. Только чувства. ♥">Edit</a>
+                  </div>
+                  <div class="box-body">
+                    <p class="about-hello">hey everyone!!! ♥</p>
+                    <div class="about-text">
+                      <p>Вика, с днём рождения! Пусть этот год будет полон цветов, тёплых встреч и поводов улыбаться.</p>
+<p>Загадывай самое смелое желание — и пусть оно обязательно сбудется. Сияй, ты этого достойна!</p>
+                    </div>
+                    <div class="about-sign">с любовью ♥</div>
+                  </div>
+                </section>
+
+                <section class="box" id="meet" aria-labelledby="meet-title">
+                  <div class="box-head">
+                    <span class="head-title" id="meet-title">Who I'd Like to Meet</span>
+                  </div>
+                  <div class="box-body">
+                    <p class="meet-text">людей, с которыми всегда тепло и по-настоящему.</p>
+                    <ul class="cute-list">
+                      <li>тех, кто помнит важные даты;</li>
+<li>кто говорит правду в лицо, а не за спиной;</li>
+<li>кто остаётся рядом без повода и умеет слушать.</li>
+                    </ul>
+                  </div>
+                </section>
+
+                <section class="box" id="music" aria-labelledby="music-title">
+                  <div class="box-head">
+                    <span class="head-title" id="music-title">My Music</span>
+                    <a class="head-link" href="#" data-toast="Плейлист: Happy Birthday (8-bit). Другие треки не нужны ♥">View All</a>
+                  </div>
+                  <div class="box-body">
+                    <div class="player" id="player">
+                      <div class="player-top">
+                        <button class="play-btn" id="play-btn" type="button" aria-label="Включить мелодию" aria-pressed="false">
+                          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                        </button>
+                        <div class="track-meta">
+                          <div class="track-title">Happy Birthday (8-bit) <span class="chip">NEW</span></div>
+                          <div class="track-artist">xX_Вика_Xx · для тебя ♥</div>
+                        </div>
+                      </div>
+                      <div class="progress" id="progress" role="progressbar" aria-label="Прогресс мелодии" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                        <div class="progress-fill" id="progress-fill"></div>
+                      </div>
+                      <div class="player-bottom">
+                        <span class="time" id="time">00:00 / 00:16</span>
+                        <span class="eq" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+                        <span aria-hidden="true">🔊</span>
+                      </div>
+                    </div>
+                  </div>
+                </section>
+              </div>
+
+              <div>
+                <section class="box" id="top8" aria-labelledby="top8-title">
+                  <div class="box-head">
+                    <span class="head-title" id="top8-title">My Top 8</span>
+                    <a class="head-link" href="#gallery">view all 8</a>
+                  </div>
+                  <div class="box-body">
+                    <p class="top8-lead">8 причин, почему ты — лучшая:</p>
+                    <div class="top8-grid">
+                                            <div class="top8-item">
+                        <button type="button" class="photo-open" data-index="0" aria-label="Открыть фото: нежность">
+                          <img src="photos/01.jpg" alt="Розовые тюльпаны в белой вазе на розовом фоне" loading="lazy" width="120" height="120">
+                        </button>
+                        <span>нежность</span>
+                      </div>
+                      <div class="top8-item">
+                        <button type="button" class="photo-open" data-index="1" aria-label="Открыть фото: красота">
+                          <img src="photos/02.jpg" alt="Нежно-розовый торт с блёстками на столе" loading="lazy" width="120" height="120">
+                        </button>
+                        <span>красота</span>
+                      </div>
+                      <div class="top8-item">
+                        <button type="button" class="photo-open" data-index="2" aria-label="Открыть фото: мечты">
+                          <img src="photos/03.jpg" alt="Розовый воздушный шарик на белом стуле" loading="lazy" width="120" height="120">
+                        </button>
+                        <span>мечты</span>
+                      </div>
+                      <div class="top8-item">
+                        <button type="button" class="photo-open" data-index="3" aria-label="Открыть фото: доброта">
+                          <img src="photos/04.jpg" alt="Поле розовых пионов" loading="lazy" width="120" height="120">
+                        </button>
+                        <span>доброта</span>
+                      </div>
+                      <div class="top8-item">
+                        <button type="button" class="photo-open" data-index="4" aria-label="Открыть фото: сладкое">
+                          <img src="photos/05.jpg" alt="Розовые макаруны на тарелке" loading="lazy" width="120" height="120">
+                        </button>
+                        <span>сладкое</span>
+                      </div>
+                      <div class="top8-item">
+                        <button type="button" class="photo-open" data-index="5" aria-label="Открыть фото: стиль">
+                          <img src="photos/06.jpg" alt="Розово-оранжевый закат над водой" loading="lazy" width="120" height="120">
+                        </button>
+                        <span>стиль</span>
+                      </div>
+                      <div class="top8-item">
+                        <button type="button" class="photo-open" data-index="6" aria-label="Открыть фото: энергия">
+                          <img src="photos/07.jpg" alt="Букет розовых роз на тёмном фоне" loading="lazy" width="120" height="120">
+                        </button>
+                        <span>энергия</span>
+                      </div>
+                      <div class="top8-item">
+                        <button type="button" class="photo-open" data-index="7" aria-label="Открыть фото: дружба">
+                          <img src="photos/08.jpg" alt="Нежно-розовая роза крупным планом" loading="lazy" width="120" height="120">
+                        </button>
+                        <span>дружба</span>
+                      </div>
+                    </div>
+                    <p class="top8-foot"><a href="#gallery">View All Photos →</a></p>
+                  </div>
+                </section>
+
+                <section class="box" id="comments" aria-labelledby="comments-title">
+                  <div class="box-head">
+                    <span class="head-title" id="comments-title">Comments (1)</span>
+                    <a class="head-link" href="#" data-toast="Все комментарии — это в основном «с днём рождения!!!» ♥">View All</a>
+                  </div>
+                  <div class="box-body">
+                                        <article class="comment">
+                      <div class="avatar" aria-hidden="true">М</div>
+                      <div>
+                        <a class="comment-name" href="#" data-toast="Это Маша. Она передаёт привет ♥">Маша</a>
+                        <span class="comment-date">08/03/2027 00:01</span>
+                        <p class="comment-text">с днём рождения, Вика!!! пусть всё сбудется ♥</p>
+                      </div>
+                    </article>
+                    <form class="comment-form" id="comment-form">
+                      <input type="text" id="comment-input" placeholder="Написать комментарий..." aria-label="Текст комментария" maxlength="140" autocomplete="off">
+                      <button class="btn-2006" type="submit">Add</button>
+                    </form>
+                  </div>
+                </section>
+              </div>
+            </div>
+
+            <section class="box" id="gallery" aria-labelledby="gallery-title">
+              <div class="box-head">
+                <span class="head-title" id="gallery-title">My Pics (8)</span>
+                <a class="head-link" href="#" data-toast="Все фото уже здесь. Листай и улыбайся ♥">View All Pics</a>
+              </div>
+              <div class="box-body">
+                <div class="gallery-grid">
+                                    <button class="gallery-item photo-open" type="button" data-index="0" aria-label="Открыть фото 1">
+                    <img src="photos/01.jpg" alt="Розовые тюльпаны в белой вазе на розовом фоне" loading="lazy" width="160" height="160">
+                  </button>
+                  <button class="gallery-item photo-open" type="button" data-index="1" aria-label="Открыть фото 2">
+                    <img src="photos/02.jpg" alt="Нежно-розовый торт с блёстками на столе" loading="lazy" width="160" height="160">
+                  </button>
+                  <button class="gallery-item photo-open" type="button" data-index="2" aria-label="Открыть фото 3">
+                    <img src="photos/03.jpg" alt="Розовый воздушный шарик на белом стуле" loading="lazy" width="160" height="160">
+                  </button>
+                  <button class="gallery-item photo-open" type="button" data-index="3" aria-label="Открыть фото 4">
+                    <img src="photos/04.jpg" alt="Поле розовых пионов" loading="lazy" width="160" height="160">
+                  </button>
+                  <button class="gallery-item photo-open" type="button" data-index="4" aria-label="Открыть фото 5">
+                    <img src="photos/05.jpg" alt="Розовые макаруны на тарелке" loading="lazy" width="160" height="160">
+                  </button>
+                  <button class="gallery-item photo-open" type="button" data-index="5" aria-label="Открыть фото 6">
+                    <img src="photos/06.jpg" alt="Розово-оранжевый закат над водой" loading="lazy" width="160" height="160">
+                  </button>
+                  <button class="gallery-item photo-open" type="button" data-index="6" aria-label="Открыть фото 7">
+                    <img src="photos/07.jpg" alt="Букет розовых роз на тёмном фоне" loading="lazy" width="160" height="160">
+                  </button>
+                  <button class="gallery-item photo-open" type="button" data-index="7" aria-label="Открыть фото 8">
+                    <img src="photos/08.jpg" alt="Нежно-розовая роза крупным планом" loading="lazy" width="160" height="160">
+                  </button>
+                </div>
+                <p class="gallery-note">кликни на любое фото — откроется просмотр ♥ (листать можно стрелками)</p>
+              </div>
+            </section>
+
+            <section class="box" aria-labelledby="stats-title">
+              <div class="box-head">
+                <span class="head-title" id="stats-title">Profile Stats</span>
+                <a class="head-link" href="#" data-toast="Статистика не врёт: любви здесь на все 100%. ♥">Details</a>
+              </div>
+              <div class="box-body">
+                <div class="stats-grid">
+                  <div class="stat"><b>20</b><span>лет</span></div>
+                  <div class="stat"><b>8</b><span>фото</span></div>
+                  <div class="stat"><b>8</b><span>причин</span></div>
+                  <div class="stat"><b>100%</b><span>любовь</span></div>
+                </div>
+                <div class="counter-row">
+                  <span class="counter-label">Visitors since 08.03.2027:</span>
+                  <span class="counter" id="visitor-counter" data-target="8080">00 000</span>
+                </div>
+                <div class="badges" aria-label="Значки профиля">
+                                    <div class="badge88" title="Лучше всего смотреть в Firefox 1.5">Best viewed<br>in Firefox</div>
+                  <div class="badge88 alt" title="Сделано с любовью">Made with<br>love ♥</div>
+                  <div class="badge88 alt2" title="20 лет">20<br>Birthday girl</div>
+                  <div class="badge88" title="Y2K навсегда">Y2K<br>forever</div>
+                  <div class="badge88 alt" title="Розовое настроение">Stay<br>pink ♥</div>
+                  <div class="badge88 alt2" title="Бесплатный MySpace-профиль">Free<br>SMP</div>
+                </div>
+              </div>
+            </section>
+
+          </main>
+
+          <aside class="rail rail-right" aria-hidden="true">
+            <p>friends<br>forever<br>&lt;3</p>
+            <span class="sparkle">★ ♥ ★</span>
+            <div class="sticker">good<br>times</div>
+            <p>so many<br>memories...</p>
+            <span class="sparkle">✦</span>
+            <p class="tiny">no crisis<br>can break us</p>
+          </aside>
+        </div>
+
+        <footer class="ms-footer">
+          <div class="footer-logo"><span class="my">my</span><span class="space">space</span></div>
+          <div class="footer-links">
+            <a href="#" data-toast="About MySpace: место, где живут лучшие воспоминания.">About</a>
+            <a href="#" data-toast="FAQ: да, это официальный сайт. Нет, не официальный. Но самый тёплый.">FAQ</a>
+            <a href="#" data-toast="Terms: обниматься, поздравлять, не забывать друзей.">Terms</a>
+            <a href="#" data-toast="Privacy: твои фото в безопасности, это локальный сайт.">Privacy</a>
+            <a href="#" data-toast="Safety Tips: не забывай торт и пить воду ♥">Safety Tips</a>
+            <a href="#" data-toast="Contact: просто напиши Вике «с днём рождения».">Contact MySpace</a>
+          </div>
+          <div>© 2006—2027 MySpace. All rights reserved. Made with ♥ for Vika&#x27;s 20th birthday.</div>
+          <div>Best viewed in Firefox at 1024×768 · Stay pink</div>
+        </footer>
+      </div>
+    </div>
+
+    <div class="bezel" aria-hidden="true">
+      <span class="brand">Samsung</span>
+      <span class="led"></span>
+      <span>SyncMaster 793DF</span>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр фотографий" aria-hidden="true">
+    <div class="lightbox-inner">
+      <button class="lb-btn lb-close" id="lb-close" type="button" aria-label="Закрыть">✕</button>
+      <button class="lb-btn lb-nav lb-prev" id="lb-prev" type="button" aria-label="Предыдущее фото">‹</button>
+      <img id="lb-img" src="photos/01.jpg" alt="">
+      <div class="lb-caption" id="lb-caption"></div>
+      <div class="lb-count" id="lb-count"></div>
+      <button class="lb-btn lb-nav lb-next" id="lb-next" type="button" aria-label="Следующее фото">›</button>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

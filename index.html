@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Сайты-поздравления, фото-подарки и карточки для WB / Ozon — заказать</title>
+<meta name="description" content="Персональный сайт-поздравление с вашими фото за 1 день — от 400 ₽. Инфографика и карточки товаров для Wildberries и Ozon — от 500 ₽. Ретушь фото, коллажи и открытки — от 150 ₽.">
+<!--
+  ============================================================
+  Контакты: Telegram @sshiningmatter (все кнопки «Написать» ведут в него).
+  Ссылки на демо и видео: demo/index.html, pink-demo/index.html и reels.mp4
+  ============================================================
+-->
+<style>
+  :root {
+    --bg: #060a1e;
+    --bg2: #0c1538;
+    --card: #101a40;
+    --card2: #16224f;
+    --line: rgba(124, 196, 255, 0.18);
+    --ice: #7cc4ff;
+    --gold: #ffd166;
+    --gold2: #ffb83d;
+    --text: #f2f6ff;
+    --muted: #9fb0d6;
+    --radius: 22px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    color: var(--text);
+    font: 16px/1.55 "Segoe UI", Roboto, Arial, sans-serif;
+    background:
+      radial-gradient(900px 600px at 85% -5%, rgba(60, 110, 230, 0.35), transparent 60%),
+      radial-gradient(700px 500px at -10% 30%, rgba(124, 196, 255, 0.14), transparent 60%),
+      radial-gradient(700px 500px at 100% 75%, rgba(255, 209, 102, 0.10), transparent 60%),
+      var(--bg);
+    overflow-x: hidden;
+  }
+  a { color: inherit; }
+  img, video { max-width: 100%; display: block; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 22px; }
+
+  /* ---------- шапка ---------- */
+  header {
+    position: sticky; top: 0; z-index: 50;
+    backdrop-filter: blur(14px);
+    background: rgba(6, 10, 30, 0.72);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav { display: flex; align-items: center; gap: 26px; height: 64px; }
+  .logo { font-weight: 900; letter-spacing: -0.02em; font-size: 18px; text-decoration: none; white-space: nowrap; }
+  .logo span { color: var(--gold); }
+  .nav-links { display: flex; gap: 22px; margin-left: auto; }
+  .nav-links a { color: var(--muted); text-decoration: none; font-size: 14.5px; font-weight: 600; }
+  .nav-links a:hover { color: #fff; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    padding: 13px 22px; border-radius: 999px; font-weight: 800; font-size: 15px;
+    text-decoration: none; border: 0; cursor: pointer; white-space: nowrap;
+    transition: transform .15s ease, box-shadow .15s ease, filter .15s ease;
+  }
+  .btn:hover { transform: translateY(-2px); }
+  .btn-gold { background: linear-gradient(180deg, #ffe08a, var(--gold2)); color: #1c1400; box-shadow: 0 10px 30px rgba(255, 190, 50, .32); }
+  .btn-ghost { background: rgba(124, 196, 255, .1); color: #dcebff; border: 1px solid rgba(124, 196, 255, .4); }
+  .btn-sm { padding: 10px 18px; font-size: 14px; }
+
+  /* ---------- hero ---------- */
+  .hero { padding: 72px 0 60px; }
+  .hero-grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: 48px; align-items: center; }
+  .pill {
+    display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px; border-radius: 999px;
+    background: rgba(124, 196, 255, .1); border: 1px solid rgba(124, 196, 255, .3);
+    color: var(--ice); font-size: 13px; font-weight: 700; letter-spacing: .02em;
+  }
+  .pill .dot { width: 8px; height: 8px; border-radius: 50%; background: #52e08a; box-shadow: 0 0 10px #52e08a; }
+  h1 { margin: 20px 0 16px; font-size: clamp(34px, 4.6vw, 54px); line-height: 1.06; letter-spacing: -0.025em; font-weight: 900; }
+  h1 .g { color: var(--gold); }
+  h1 .i { color: var(--ice); }
+  .lead { color: var(--muted); font-size: 18px; max-width: 540px; margin: 0 0 28px; }
+  .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 30px; }
+  .facts { display: flex; flex-wrap: wrap; gap: 26px; }
+  .fact b { display: block; font-size: 22px; font-weight: 900; letter-spacing: -0.01em; }
+  .fact span { color: var(--muted); font-size: 13.5px; }
+
+  .phone-wrap { display: flex; flex-direction: column; align-items: center; gap: 14px; }
+  .phone {
+    width: min(300px, 78vw); aspect-ratio: 9 / 16; padding: 10px; border-radius: 42px;
+    background: linear-gradient(160deg, #25356f, #0a1130);
+    border: 1px solid rgba(160, 200, 255, .28);
+    box-shadow: 0 40px 90px rgba(0, 0, 0, .55), 0 0 0 6px rgba(124, 196, 255, .06);
+    position: relative;
+  }
+  .phone video { width: 100%; height: 100%; object-fit: cover; border-radius: 33px; background: #000; }
+  .phone-links { display: flex; flex-direction: column; align-items: center; gap: 7px; }
+  .phone-link { color: var(--muted); font-size: 13.5px; text-decoration: none; font-weight: 600; }
+  .phone-link:hover { color: #fff; }
+  .phone-link.pink-link { color: #ffb3d9; }
+  .note a { color: var(--ice); font-weight: 700; }
+
+  /* ---------- секции ---------- */
+  section { padding: 66px 0; }
+  .sec-head { max-width: 680px; margin-bottom: 34px; }
+  .kicker { color: var(--gold); font-size: 13px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; margin-bottom: 10px; }
+  h2 { margin: 0 0 12px; font-size: clamp(28px, 3.4vw, 40px); line-height: 1.1; letter-spacing: -0.02em; font-weight: 900; }
+  .sec-head p { color: var(--muted); margin: 0; font-size: 16.5px; }
+
+  .cards3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+  .price-card {
+    position: relative; background: linear-gradient(180deg, var(--card2), var(--card));
+    border: 1px solid var(--line); border-radius: var(--radius); padding: 26px 24px 24px;
+    display: flex; flex-direction: column; gap: 14px;
+  }
+  .price-card.hit { border-color: rgba(255, 209, 102, .65); box-shadow: 0 20px 60px rgba(255, 190, 50, .14); }
+  .hit-badge {
+    position: absolute; top: -13px; left: 24px; padding: 5px 12px; border-radius: 999px;
+    background: linear-gradient(180deg, #ffe08a, var(--gold2)); color: #1c1400; font-size: 12px; font-weight: 900;
+    letter-spacing: .04em; text-transform: uppercase;
+  }
+  .price-card h3 { margin: 0; font-size: 21px; font-weight: 800; }
+  .price { font-size: 36px; font-weight: 900; letter-spacing: -0.02em; line-height: 1; }
+  .price small { font-size: 15px; color: var(--muted); font-weight: 600; }
+  .price-card ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 9px; color: #d5e1fb; font-size: 14.5px; flex: 1; }
+  .price-card li { padding-left: 24px; position: relative; }
+  .price-card li::before { content: "✓"; position: absolute; left: 0; color: var(--ice); font-weight: 900; }
+  .note { margin-top: 18px; color: var(--muted); font-size: 14px; }
+  .note b { color: var(--gold); }
+
+  .services { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  .service {
+    background: rgba(16, 26, 64, .72); border: 1px solid var(--line); border-radius: 18px; padding: 20px 20px 18px;
+    display: flex; flex-direction: column; gap: 6px;
+  }
+  .service b { font-size: 16.5px; }
+  .service span { color: var(--muted); font-size: 14px; }
+  .service .p { color: var(--gold); font-weight: 800; margin-top: 6px; }
+
+  .steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; counter-reset: step; }
+  .step { background: rgba(16, 26, 64, .55); border: 1px solid var(--line); border-radius: 18px; padding: 22px; }
+  .step::before {
+    counter-increment: step; content: "0" counter(step);
+    display: inline-grid; place-items: center; width: 38px; height: 38px; border-radius: 12px;
+    background: rgba(124, 196, 255, .14); color: var(--ice); font-weight: 900; margin-bottom: 12px;
+  }
+  .step b { display: block; font-size: 17px; margin-bottom: 5px; }
+  .step span { color: var(--muted); font-size: 14.5px; }
+
+  /* ---------- контакты ---------- */
+  .cta-box {
+    background: linear-gradient(135deg, #1a3276 0%, #0c163c 55%, #2a1f52 100%);
+    border: 1px solid rgba(124, 196, 255, .3); border-radius: 28px; padding: 44px 38px;
+    display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); gap: 28px; align-items: center;
+  }
+  .cta-box h2 { margin-bottom: 10px; }
+  .cta-box p { color: #c9d8fa; margin: 0; font-size: 16px; }
+  .cta-links { display: flex; flex-direction: column; gap: 10px; }
+  .cta-links .btn { width: 100%; }
+  .cta-links small { color: rgba(220, 232, 255, .6); font-size: 12.5px; text-align: center; }
+
+  footer { padding: 30px 0 44px; color: var(--muted); font-size: 13.5px; border-top: 1px solid var(--line); margin-top: 40px; }
+  .foot { display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; }
+
+  @media (max-width: 940px) {
+    .hero-grid { grid-template-columns: 1fr; gap: 36px; }
+    .phone-wrap { order: -1; }
+    .phone { width: min(260px, 70vw); }
+    .cards3, .services, .steps { grid-template-columns: 1fr; }
+    .cta-box { grid-template-columns: 1fr; padding: 30px 22px; }
+    .nav-links { display: none; }
+  }
+  @media (max-width: 520px) {
+    .hero { padding: 44px 0 30px; }
+    section { padding: 48px 0; }
+    .nav .btn { padding: 9px 14px; font-size: 13px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top">сайты<span>•</span>фото<span>•</span>карточки</a>
+    <nav class="nav-links">
+      <a href="#pozdravleniya">Сайты-поздравления</a>
+      <a href="#foto">Фото и коллажи</a>
+      <a href="#kartochki">Карточки WB / Ozon</a>
+      <a href="#how">Как работаем</a>
+    </nav>
+    <a class="btn btn-gold btn-sm" href="https://t.me/sshiningmatter" target="_blank" rel="noopener">Написать</a>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <div class="hero-grid">
+      <div>
+        <span class="pill"><span class="dot"></span>На связи ежедневно · отвечаю за 15 минут</span>
+        <h1>Сайты-поздравления <span class="g">за 1 день</span>, карточки для <span class="i">WB / Ozon</span> и <span class="g">фото-подарки</span></h1>
+        <p class="lead">Персональный сайт-поздравление с вашими фото, словами и музыкой — подарок, который не забудут. Продающие карточки товаров для маркетплейсов. А ещё — ретушь фото, коллажи и открытки из ваших фотографий.</p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="https://t.me/sshiningmatter" target="_blank" rel="noopener">Написать в Telegram</a>
+          <a class="btn btn-ghost" href="#pozdravleniya">Смотреть цены</a>
+        </div>
+        <div class="facts">
+          <div class="fact"><b>1 день</b><span>срок изготовления</span></div>
+          <div class="fact"><b>от 400 ₽</b><span>сайт-поздравление</span></div>
+          <div class="fact"><b>от 500 ₽</b><span>карточка товара</span></div>
+          <div class="fact"><b>от 150 ₽</b><span>ретушь и фото</span></div>
+          <div class="fact"><b>до результата</b><span>правки включены</span></div>
+        </div>
+      </div>
+      <div class="phone-wrap">
+        <div class="phone">
+          <video src="reels.mp4" poster="cover.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Пример сайта-поздравления"></video>
+        </div>
+        <div class="phone-links">
+          <a class="phone-link" href="demo/index.html" target="_blank" rel="noopener">Зимний пример сайта (Новый год) →</a>
+          <a class="phone-link pink-link" href="pink-demo/index.html" target="_blank" rel="noopener">Розовый пример сайта (день рождения) →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section id="pozdravleniya">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Подарки</div>
+        <h2>Сайт-поздравление под ключ</h2>
+        <p>Настоящий сайт в стиле MySpace 2006 года: профиль, фото, блок «Топ-8», комментарии и музыка. Открывается по ссылке с телефона и компьютера. Два готовых стиля: зимний синий и нежно-розовый — под день рождения, 14 февраля или 8 Марта.</p>
+      </div>
+      <div class="cards3">
+        <div class="price-card">
+          <h3>Открытка</h3>
+          <div class="price">400 <small>₽</small></div>
+          <ul>
+            <li>До 4 ваших фото</li>
+            <li>Текст поздравления (помогу написать)</li>
+            <li>8-битная мелодия</li>
+            <li>Ссылка на сайт</li>
+          </ul>
+          <a class="btn btn-ghost" href="https://t.me/sshiningmatter" target="_blank" rel="noopener">Заказать</a>
+        </div>
+        <div class="price-card hit">
+          <span class="hit-badge">Хит</span>
+          <h3>Подарок</h3>
+          <div class="price">900 <small>₽</small></div>
+          <ul>
+            <li>10 фото и подписи к каждому</li>
+            <li>Индивидуальный текст и блок «Топ-8» (8 причин с фото)</li>
+            <li>Музыка и комментарии</li>
+            <li>QR-код для печати или открытки</li>
+            <li>Срочно за 24 часа — бесплатно</li>
+          </ul>
+          <a class="btn btn-gold" href="https://t.me/sshiningmatter" target="_blank" rel="noopener">Заказать подарок</a>
+        </div>
+        <div class="price-card">
+          <h3>Премиум</h3>
+          <div class="price">1 900 <small>₽</small></div>
+          <ul>
+            <li>Всё из тарифа «Подарок»</li>
+            <li>Индивидуальная тема и цвета под ваш стиль</li>
+            <li>Поздравление в стихах или расширенный текст</li>
+            <li>2 круга правок</li>
+          </ul>
+          <a class="btn btn-ghost" href="https://t.me/sshiningmatter" target="_blank" rel="noopener">Заказать</a>
+        </div>
+      </div>
+      <p class="note">Живые примеры: <a href="demo/index.html" target="_blank" rel="noopener">зимний синий</a> · <a href="pink-demo/index.html" target="_blank" rel="noopener">нежно-розовый</a>. В демо — только стоковые фото, твои фото и имя появятся только на твоём сайте.</p>
+    </div>
+  </section>
+
+  <section id="foto">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Фото и коллажи</div>
+        <h2>Фото-подарки и оформление</h2>
+        <p>Не только сайт: приведу в порядок ваши фото, соберу коллаж или открытку и оформлю соцсети. Срок — от 1 дня.</p>
+      </div>
+      <div class="services">
+        <div class="service"><b>Ретушь и обработка фото</b><span>Цветокоррекция, кожа, фон, кадрирование</span><div class="p">от 150 ₽ / фото</div></div>
+        <div class="service"><b>Коллаж из фото</b><span>Для печати, сторис или личного сайта</span><div class="p">от 300 ₽</div></div>
+        <div class="service"><b>Открытка или постер с фото</b><span>Макет для печати или электронная открытка</span><div class="p">от 300 ₽</div></div>
+        <div class="service"><b>Оформление соцсетей</b><span>Аватар, шапка профиля, шаблон сторис</span><div class="p">от 400 ₽</div></div>
+      </div>
+      <p class="note">📸 Фото присылаете в Telegram — обработанные файлы и макеты получаете обратно за 1–2 дня. <b>Первый заказ на фото — скидка 20%</b> за отзыв.</p>
+    </div>
+  </section>
+
+  <section id="kartochki">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Маркетплейсы</div>
+        <h2>Карточки товаров для Wildberries и Ozon</h2>
+        <p>Делаю визуал, который продаёт: главное фото с офферами, слайды с выгодами и характеристиками, описание с ключевыми словами. Срок — 1–2 дня.</p>
+      </div>
+      <div class="services">
+        <div class="service"><b>Инфографика главного фото</b><span>Крупный оффер, выгоды, УТП</span><div class="p">от 500 ₽ / слайд</div></div>
+        <div class="service"><b>Комплект слайдов 5–7 шт</b><span>Сценарий, выгоды, характеристики, доверие</span><div class="p">от 2 000 ₽</div></div>
+        <div class="service"><b>Описание + SEO-название</b><span>Ключевые слова, структура, читаемый текст</span><div class="p">от 200 ₽</div></div>
+        <div class="service"><b>Заполнение характеристик</b><span>Аккуратно, по данным товара</span><div class="p">от 300 ₽</div></div>
+        <div class="service"><b>A+ / Rich-контент</b><span>Блоки для карточки на Ozon и WB</span><div class="p">от 1 500 ₽</div></div>
+        <div class="service"><b>Баннеры и обложки</b><span>Для акций, сторис и видео</span><div class="p">от 300 ₽</div></div>
+      </div>
+      <p class="note">Первым двум клиентам — <b>скидка 30%</b> за отзыв и разрешение показать работу в портфолио.</p>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Просто</div>
+        <h2>Как это работает</h2>
+      </div>
+      <div class="steps">
+        <div class="step"><b>Пишете в Telegram</b><span>Коротко: повод, дата, что нужно — или присылаете ссылку на товар / фото.</span></div>
+        <div class="step"><b>Бриф и макет</b><span>Я задаю пару вопросов, присылаю демо или первый слайд — вы согласуете.</span></div>
+        <div class="step"><b>Готово за 1–2 дня</b><span>Получаете ссылку на сайт или готовые карточки. Правки — до результата.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="cta-box" id="contacts">
+      <div>
+        <h2>Напишите — обсудим подарок, фото или товар</h2>
+        <p>Отвечаю в течение 15 минут в Telegram. Напишите «ПОДАРОК» — пришлю примеры и помогу выбрать тариф. Нужна ретушь или коллаж — просто пришлите фото.</p>
+      </div>
+      <div class="cta-links">
+        <a class="btn btn-gold" href="https://t.me/sshiningmatter" target="_blank" rel="noopener">Telegram</a>
+        <a class="btn btn-ghost" href="https://t.me/sshiningmatter" target="_blank" rel="noopener">Написать в Telegram</a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© 2026 · сайты-поздравления, фото-подарки и карточки для маркетплейсов</span>
+    <span>Сделано на чистом HTML/CSS · без конструкторов</span>
+  </div>
+</footer>
+
+</body>
+</html>
