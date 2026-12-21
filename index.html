@@ -154,9 +154,10 @@
   }
   .cta-box h2 { margin-bottom: 10px; }
   .cta-box p { color: #c9d8fa; margin: 0; font-size: 16px; }
-  .cta-links { display: flex; flex-direction: column; gap: 10px; }
+  .cta-links { display: flex; flex-direction: column; gap: 10px; align-items: stretch; }
   .cta-links .btn { width: 100%; }
   .cta-links small { color: rgba(220, 232, 255, .6); font-size: 12.5px; text-align: center; }
+  .cta-links .qr { width: 150px; height: 150px; align-self: center; background: #fff; padding: 8px; border-radius: 18px; box-shadow: 0 8px 24px rgba(0, 0, 0, .25); }
 
   footer { padding: 30px 0 44px; color: var(--muted); font-size: 13.5px; border-top: 1px solid var(--line); margin-top: 40px; }
   .foot { display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; }
@@ -215,7 +216,7 @@
           <video src="reels.mp4" poster="cover.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Пример сайта-поздравления"></video>
         </div>
         <div class="phone-links">
-          <a class="phone-link" href="demo/index.html" target="_blank" rel="noopener">Зимний пример сайта (Новый год) →</a>
+          <a class="phone-link" href="demo/index.html" target="_blank" rel="noopener">Синий зимний пример сайта →</a>
           <a class="phone-link pink-link" href="pink-demo/index.html" target="_blank" rel="noopener">Розовый пример сайта (день рождения) →</a>
         </div>
       </div>
@@ -327,8 +328,10 @@
         <p>Отвечаю в течение 15 минут в Telegram. Напишите «ПОДАРОК» — пришлю примеры и помогу выбрать тариф. Нужна ретушь или коллаж — просто пришлите фото.</p>
       </div>
       <div class="cta-links">
-        <a class="btn btn-gold" href="https://t.me/sshiningmatter" target="_blank" rel="noopener">Telegram</a>
-        <a class="btn btn-ghost" href="https://t.me/sshiningmatter" target="_blank" rel="noopener">Написать в Telegram</a>
+        <a class="btn btn-gold" href="https://t.me/sshiningmatter" target="_blank" rel="noopener">Написать в Telegram</a>
+        <a class="btn btn-ghost" href="https://t.me/PreferredGifts_bot" target="_blank" rel="noopener">Открыть бота @PreferredGifts_bot</a>
+        <img class="qr" src="qr.png" alt="QR-код на этот сайт" width="150" height="150">
+        <small>Наведите камеру — откроется этот сайт</small>
       </div>
     </div>
   </div>
