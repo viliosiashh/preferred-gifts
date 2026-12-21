@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Что тебя ждёт в 2027? — персональное предсказание</title>
+  <meta name="description" content="Нажми и узнай своё предсказание на 2027 год. Можно отправить другу или заказать персональный сайт-подарок.">
+  <meta name="theme-color" content="#f6efe6">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Marck+Script&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#f6efe6;--paper:#fffaf3;--ink:#3b2b25;--muted:#7a6a62;--coral:#e2604c;--peach:#f3c7b2;--butter:#f3b95e;--sage:#a9c4a0;--line:#eadfce;--radius:28px}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:Manrope,system-ui,-apple-system,sans-serif;color:var(--ink);background:radial-gradient(900px 500px at 15% -10%,#fde8d8,transparent 60%),radial-gradient(700px 420px at 90% 10%,#f9e7b8,transparent 60%),var(--bg);min-height:100vh;overflow-x:hidden}
+    .wrap{max-width:860px;margin:0 auto;padding:24px 18px 60px}
+    .top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px}
+    .brand{font-weight:800;font-size:14px;letter-spacing:.02em;color:var(--muted);text-decoration:none}
+    .pill{display:inline-flex;align-items:center;gap:8px;background:rgba(255,250,243,.8);border:1px solid var(--line);padding:8px 14px;border-radius:999px;font-size:13px;color:var(--muted);backdrop-filter:blur(6px)}
+    .dot{width:8px;height:8px;border-radius:50%;background:var(--coral);box-shadow:0 0 0 5px rgba(226,96,76,.12)}
+    .hero{text-align:center;padding:28px 10px 10px}
+    .kicker{font-size:13px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#b06a5a;margin-bottom:14px}
+    h1{font-size:clamp(38px,7vw,74px);line-height:.98;margin:0 0 16px;letter-spacing:-.03em}
+    h1 .script{font-family:"Marck Script",cursive;color:var(--coral);font-weight:400}
+    .lead{font-size:18px;line-height:1.7;color:var(--muted);max-width:620px;margin:0 auto 28px}
+    .card{background:var(--paper);border:1px solid var(--line);border-radius:32px;padding:34px 28px;box-shadow:0 18px 50px rgba(74,46,34,.08);max-width:680px;margin:0 auto;position:relative;overflow:hidden}
+    .card:before{content:"";position:absolute;inset:14px;border:1px solid #ecdcc8;border-radius:22px;pointer-events:none}
+    .label{font-size:13px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#b08a72;margin-bottom:18px;position:relative}
+    .prediction{font-family:"Marck Script",cursive;font-size:clamp(44px,8vw,82px);line-height:1.1;color:var(--coral);min-height:120px;display:flex;align-items:center;justify-content:center;padding:10px 10px 18px;position:relative;transition:opacity .25s, transform .25s}
+    .prediction.fade{opacity:0;transform:translateY(8px)}
+    .sub{font-size:15px;color:var(--muted);min-height:48px;line-height:1.7;max-width:480px;margin:0 auto 10px;position:relative;transition:opacity .25s}
+    .sub.fade{opacity:0}
+    .actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:26px;position:relative}
+    .btn{appearance:none;border:0;border-radius:16px;padding:16px 28px;font:inherit;font-weight:800;font-size:16px;cursor:pointer;transition:transform .12s, box-shadow .2s;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+    .btn:hover{transform:translateY(-2px)}
+    .btn-primary{background:var(--coral);color:#fff;box-shadow:0 10px 24px rgba(226,96,76,.28)}
+    .btn-ghost{background:#fff;color:var(--ink);border:1px solid #e6d8c8}
+    .sparkles{position:absolute;inset:0;pointer-events:none}
+    .sp{position:absolute;font-size:22px;opacity:.7;animation:float 5s ease-in-out infinite}
+    .sp:nth-child(1){top:18px;left:24px;animation-delay:0s}
+    .sp:nth-child(2){top:30px;right:30px;animation-delay:.8s}
+    .sp:nth-child(3){bottom:70px;left:30px;animation-delay:1.4s}
+    .sp:nth-child(4){bottom:24px;right:40px;animation-delay:.4s;color:var(--butter)}
+    @keyframes float{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-8px) rotate(8deg)}}
+    .share-row{margin-top:18px;font-size:14px;color:var(--muted);position:relative}
+    .share-row button{background:none;border:0;color:var(--coral);font:inherit;font-weight:700;cursor:pointer;text-decoration:underline;padding:0}
+    .note{margin-top:34px;text-align:center;color:var(--muted);font-size:14px;line-height:1.7}
+    .cta{margin-top:34px;background:#fff;border:1px solid var(--line);border-radius:24px;padding:24px;display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+    .cta h2{margin:0 0 6px;font-size:24px;letter-spacing:-.02em}
+    .cta p{margin:0;color:var(--muted);line-height:1.7}
+    .cta .btn{white-space:nowrap}
+    footer{margin-top:30px;text-align:center;font-size:13px;color:#8a7d74}
+    footer a{color:#8a7d74}
+    @media (max-width:640px){.card{padding:28px 20px}.cta{flex-direction:column;align-items:flex-start}.btn{width:100%;justify-content:center}.actions{flex-direction:column}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <a class="brand" href="../">preferred gifts</a>
+      <div class="pill"><span class="dot"></span>новогоднее предсказание</div>
+    </div>
+
+    <div class="hero">
+      <div class="kicker">2026 → 2027</div>
+      <h1>Что тебя ждёт <span class="script">в 2027?</span></h1>
+      <p class="lead">Нажми на кнопку — и получи своё предсказание на новый год. Можно попробовать ещё раз и отправить друзьям.</p>
+    </div>
+
+    <div class="card" id="card">
+      <div class="sparkles" aria-hidden="true">
+        <span class="sp">✦</span><span class="sp">✧</span><span class="sp">♡</span><span class="sp">✦</span>
+      </div>
+      <div class="label">твоё предсказание на 2027</div>
+      <div class="prediction" id="prediction">Нажми кнопку ✨</div>
+      <div class="sub" id="sub">Тут появится маленький знак на твой год.</div>
+      <div class="actions">
+        <button class="btn btn-primary" id="btn" type="button">Узнать предсказание</button>
+        <button class="btn btn-ghost" id="share" type="button">Скопировать ссылку</button>
+      </div>
+      <div class="share-row" id="shareMsg" aria-live="polite"></div>
+    </div>
+
+    <p class="note">Сделано просто для настроения. Никаких данных не собираем.</p>
+
+    <div class="cta">
+      <div>
+        <h2>Хочешь такой же подарок для человека?</h2>
+        <p>Сделаю персональный сайт-поздравление с фото, словами и музыкой — от 400 ₽, за 1 день.</p>
+      </div>
+      <a class="btn btn-primary" href="https://t.me/PreferredGifts_bot?start=pred2027" target="_blank" rel="noopener">Заказать в боте</a>
+    </div>
+
+    <footer>© 2026 · <a href="../">preferred gifts</a> · персональные сайты-подарки</footer>
+  </div>
+
+  <script>
+    const items = [
+      {t:"Большая удача", s:"Год принесёт момент, когда всё сложится лучше, чем ты планировал(а)."},
+      {t:"Новые деньги", s:"Появится возможность заработать или получить то, о чём давно думал(а)."},
+      {t:"Тёплая любовь", s:"Рядом будет человек или момент, который согреет сильнее пледа."},
+      {t:"Путешествие", s:"2027 откроет новое место — даже маленькая поездка станет особенной."},
+      {t:"Новый уровень", s:"Ты заметишь, как вырос(ла) — и смело возьмёшь своё."},
+      {t:"Мечта сбудется", s:"То, что откладывал(а), наконец станет реальным."},
+      {t:"Крутые знакомства", s:"Появится человек, который изменит твой год в хорошую сторону."},
+      {t:"Прорыв в делах", s:"Идея, которую ты носишь в голове, finally выстрелит."},
+      {t:"Спокойствие", s:"Год подарит больше лёгкости и меньше лишних переживаний."},
+      {t:"Яркая история", s:"Случится событие, которое захочется вспоминать с улыбкой."},
+      {t:"Сюрприз", s:"Неожиданный подарок или новость сделает день особенно тёплым."},
+      {t:"Смелость", s:"Ты решишься на то, на что давно не хватало смелости."}
+    ];
+    const pred = document.getElementById('prediction');
+    const sub = document.getElementById('sub');
+    const btn = document.getElementById('btn');
+    const share = document.getElementById('share');
+    const msg = document.getElementById('shareMsg');
+    let last = -1;
+    function pick(){
+      let i;
+      do { i = Math.floor(Math.random()*items.length); } while(i===last && items.length>1);
+      last = i;
+      pred.classList.add('fade'); sub.classList.add('fade');
+      setTimeout(()=>{
+        pred.textContent = items[i].t;
+        sub.textContent = items[i].s;
+        pred.classList.remove('fade'); sub.classList.remove('fade');
+        btn.textContent = 'Ещё предсказание';
+      }, 180);
+    }
+    btn.addEventListener('click', pick);
+    share.addEventListener('click', async () => {
+      const url = window.location.href;
+      try {
+        await navigator.clipboard.writeText(url);
+        msg.textContent = 'Ссылка скопирована — можно отправить другу.';
+      } catch (e) {
+        msg.textContent = url;
+      }
+      setTimeout(()=>{ msg.textContent=''; }, 3000);
+    });
+  </script>
+</body>
+</html>
