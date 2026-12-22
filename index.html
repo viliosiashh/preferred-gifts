@@ -3,14 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>preferred gifts — сайты-поздравления, фото-подарки и карточки для WB / Ozon</title>
-<meta name="description" content="Персональный сайт-поздравление с вашими фото, словами и музыкой — от 400 ₽, готово за 1 день. Коллажи и оформление соцсетей — от 300 ₽. Карточки товаров для Wildberries и Ozon — от 500 ₽.">
+<title>preferred gifts — сайты-поздравления, коллажи и карточки для WB / Ozon</title>
+<meta name="description" content="Персональный сайт-поздравление с вашими фото, словами и музыкой — от 400 ₽, готово за 1 день. Коллаж из ваших фото — от 300 ₽. Инфографика и карточки товаров для Wildberries и Ozon — от 500 ₽.">
 <meta name="theme-color" content="#e3ddd6">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%23e3ddd6'/%3E%3Cpath d='M12 3.2c.9 5.2 3.4 7.7 8.6 8.6-5.2.9-7.7 3.4-8.6 8.6-.9-5.2-3.4-7.7-8.6-8.6 5.2-.9 7.7-3.4 8.6-8.6z' fill='%232b2521'/%3E%3C/svg%3E">
-<meta property="og:title" content="preferred gifts — подарки, сайты и карточки для маркетплейсов">
-<meta property="og:description" content="Сайт-поздравление под ключ за 1 день — от 400 ₽. Фото-подарки и карточки для WB / Ozon.">
+<meta property="og:title" content="preferred gifts — сайты-поздравления, коллажи и карточки для маркетплейсов">
+<meta property="og:description" content="Сайт-поздравление с вашими фото, словами и музыкой — от 400 ₽, готово за 1 день. Коллажи из фото и карточки для WB / Ozon.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://viliosiashh.github.io/preferred-gifts/images/hero-1.jpg">
+<meta property="og:image" content="https://viliosiashh.github.io/preferred-gifts/images/demo-pink.jpg">
 <!--
   Все кнопки заказа ведут в Telegram-бот: https://t.me/PreferredGifts_bot
   Демо: demo/index.html, pink-demo/index.html, 2027/index.html
@@ -115,44 +115,47 @@
 
   /* ---------- hero ---------- */
   .hero{padding-top:6px}
-  .hero-slider{
-    position:relative;height:572px;border-radius:var(--r-lg);overflow:hidden;
-    background:#3a2e26;box-shadow:0 30px 70px rgba(48,34,24,.16);
-  }
-  .hero-slide{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .9s ease,visibility .9s}
-  .hero-slide.is-active{opacity:1;visibility:visible}
-  .hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.02)}
-  .hero-slide.is-active .hero-bg{animation:kenburns 8s ease-out forwards}
-  @keyframes kenburns{from{transform:scale(1.02)}to{transform:scale(1.075)}}
-  .hero-slide::after{
-    content:"";position:absolute;inset:0;
+  .hero-card{
+    position:relative;display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);min-height:560px;
+    border-radius:var(--r-lg);overflow:hidden;color:#fffdf9;
     background:
-      linear-gradient(90deg, rgba(33,25,20,.78) 0%, rgba(36,27,21,.56) 38%, rgba(36,27,21,.12) 72%, rgba(36,27,21,.06) 100%),
-      linear-gradient(0deg, rgba(33,25,20,.5) 0%, rgba(33,25,20,0) 42%);
+      radial-gradient(680px 420px at 86% 16%, rgba(168,98,63,.5), transparent 66%),
+      radial-gradient(520px 360px at 4% 100%, rgba(255,236,214,.12), transparent 62%),
+      linear-gradient(135deg,#362e29 0%,#241f1c 100%);
+    box-shadow:0 30px 70px rgba(48,34,24,.18);
   }
-  .hero-copy{position:absolute;z-index:2;left:0;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;padding:56px 64px 72px;max-width:700px;color:#fffdf9}
+  .hero-copy{position:relative;z-index:2;display:flex;flex-direction:column;justify-content:center;padding:56px 20px 56px 60px;max-width:660px}
   .hero-tag{
     align-self:flex-start;display:inline-flex;align-items:center;gap:8px;padding:8px 15px;border-radius:999px;
-    border:1px solid rgba(255,255,255,.38);background:rgba(255,255,255,.1);
-    -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+    border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);
     font-size:11.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,252,246,.95);
   }
-  .hero h1{margin:22px 0 0;font-size:clamp(42px,5.4vw,74px);line-height:1.02;font-weight:300;letter-spacing:-.025em;color:#fffdf9;text-wrap:balance}
-  .hero-text{margin:22px 0 0;max-width:470px;font-size:17.5px;line-height:1.62;color:rgba(255,250,244,.9);font-weight:400}
-  .hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:30px}
+  .hero h1{margin:22px 0 0;font-size:clamp(38px,4.5vw,62px);line-height:1.04;font-weight:300;letter-spacing:-.025em;color:#fffdf9;text-wrap:balance}
+  .hero-text{margin:20px 0 0;max-width:450px;font-size:17px;line-height:1.62;color:rgba(255,250,244,.86);font-weight:400}
+  .hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:28px}
+  .hero-meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin-top:22px}
   .hero-price{
-    display:inline-flex;align-items:center;padding:13px 20px;border-radius:999px;
+    display:inline-flex;align-items:center;padding:10px 18px;border-radius:999px;
     font-size:16px;font-weight:600;letter-spacing:.01em;color:#fffdf9;
-    border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.26);background:rgba(255,255,255,.08);
   }
-  .hero-dots{position:absolute;z-index:3;left:64px;bottom:34px;display:flex;gap:8px}
-  .hero-dot{
-    width:9px;height:9px;border-radius:999px;border:0;padding:0;cursor:pointer;
-    background:rgba(255,255,255,.42);transition:width .3s ease,background .3s ease;
+  .hero-meta > span:not(.hero-price){font-size:13px;color:rgba(255,250,244,.66)}
+  .hero-stage{position:relative;min-height:560px}
+  .hero-shot{
+    position:absolute;display:block;border-radius:18px;overflow:hidden;text-decoration:none;color:#fffdf9;
+    background:#1b1918;border:1px solid rgba(255,255,255,.16);
+    box-shadow:0 24px 50px rgba(0,0,0,.42);
+    transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .3s;
   }
-  .hero-dot:hover{background:rgba(255,255,255,.8)}
-  .hero-dot.is-active{width:32px;background:#fffdf9}
-  .hero-dot:focus-visible{outline:2px solid #fff;outline-offset:3px}
+  .hero-shot img{width:100%;height:auto}
+  .hero-shot:hover,.hero-shot:focus-visible{z-index:6;box-shadow:0 30px 60px rgba(0,0,0,.55)}
+  .hero-shot:focus-visible{outline:2px solid #fff;outline-offset:4px}
+  .hero-shot.shot-blue{width:clamp(170px,21vw,236px);left:2%;top:152px;transform:rotate(-8deg);z-index:1}
+  .hero-shot.shot-blue:hover{transform:rotate(0deg) translateY(-8px)}
+  .hero-shot.shot-2027{width:clamp(170px,21vw,236px);right:2%;top:64px;transform:rotate(7deg);z-index:2}
+  .hero-shot.shot-2027:hover{transform:rotate(0deg) translateY(-8px)}
+  .hero-shot.shot-pink{width:clamp(190px,23vw,258px);left:50%;top:122px;transform:translateX(-50%) rotate(-2deg);z-index:3}
+  .hero-shot.shot-pink:hover{transform:translateX(-50%) rotate(0deg) translateY(-8px)}
 
   /* ---------- feature strip ---------- */
   .features{
@@ -166,50 +169,7 @@
   .feature b{display:block;font-size:14.5px;font-weight:600;line-height:1.25}
   .feature span{display:block;font-size:12.5px;color:var(--muted);line-height:1.35;margin-top:2px}
 
-  /* ---------- catalog ---------- */
-  .catalog{display:grid;grid-template-columns:330px minmax(0,1fr);gap:26px;margin-top:28px;align-items:stretch}
-  .promo{
-    position:relative;border-radius:26px;overflow:hidden;min-height:520px;display:block;
-    color:#fffdf9;text-decoration:none;background:#b7a594;box-shadow:0 20px 46px rgba(48,34,24,.12);
-  }
-  .promo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
-  .promo:hover img{transform:scale(1.05)}
-  .promo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg, rgba(40,29,22,.05) 30%, rgba(40,29,22,.62) 100%)}
-  .promo-copy{position:absolute;z-index:2;left:28px;right:28px;bottom:28px}
-  .promo-copy h3{margin:0 0 12px;max-width:215px;font-size:29px;line-height:1.14;font-weight:400;letter-spacing:-.015em}
-  .promo-copy span{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
-  .promo-copy .ico{width:17px;height:17px;transition:transform .2s}
-  .promo:hover .ico{transform:translateX(4px)}
-  .popular-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin:2px 0 16px}
-  .popular-head h2{margin:0;font-size:29px;font-weight:400;letter-spacing:-.02em}
-  .link-more{display:inline-flex;align-items:center;gap:7px;font-size:13.5px;font-weight:500;text-decoration:none;color:#4d443e;white-space:nowrap}
-  .link-more:hover{color:var(--ink)}
-  .link-more .ico{width:16px;height:16px;transition:transform .2s}
-  .link-more:hover .ico{transform:translateX(3px)}
-  .products{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
-  .product{display:flex;flex-direction:column;min-width:0}
-  .p-img{position:relative;display:block;aspect-ratio:4/5;border-radius:20px;overflow:hidden;background:#d6ccc2}
-  .p-img img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
-  .product:hover .p-img img{transform:scale(1.055)}
-  .badge{
-    position:absolute;left:12px;top:12px;z-index:2;padding:6px 11px;border-radius:999px;
-    background:#f6f0e9;color:var(--ink);font-size:10.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;
-  }
-  .heart{
-    position:absolute;right:10px;top:10px;z-index:2;width:36px;height:36px;border-radius:50%;
-    display:grid;place-items:center;border:0;cursor:pointer;background:rgba(255,252,248,.86);color:var(--ink);
-    -webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);transition:transform .18s,background .2s,color .2s;
-  }
-  .heart .ico{width:18px;height:18px}
-  .heart:hover{transform:scale(1.08);background:#fff}
-  .heart[aria-pressed="true"]{color:#b4583d}
-  .heart[aria-pressed="true"] .ico{fill:currentColor}
-  .p-body{display:flex;flex-direction:column;flex:1;padding-top:12px}
-  .p-body h3{margin:0;font-size:16px;font-weight:600;letter-spacing:-.01em}
-  .p-body h3 a{text-decoration:none}
-  .p-body h3 a:hover{text-decoration:underline;text-underline-offset:3px}
-  .p-desc{margin:4px 0 0;font-size:12.5px;line-height:1.45;color:var(--muted);min-height:36px}
-  .p-buy{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:8px}
+  /* ---------- price + order button ---------- */
   .price{font-size:18px;font-weight:600;letter-spacing:-.02em;white-space:nowrap}
   .price small{font-size:12.5px;font-weight:500;color:var(--muted)}
   .bag-btn{
@@ -231,7 +191,7 @@
   .note a{color:var(--ink);font-weight:500;text-underline-offset:3px}
 
   /* ---------- tariff cards ---------- */
-  .tariffs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+  .tariffs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;max-width:960px}
   .tariff{
     position:relative;display:flex;flex-direction:column;padding:28px 26px 26px;border-radius:26px;
     background:var(--card);border:1px solid var(--line-2);
@@ -253,23 +213,23 @@
     background:#f4e6d8;color:#3a2d25;font-size:10.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;
   }
 
-  /* ---------- demo examples ---------- */
-  .demos-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin:46px 0 16px;flex-wrap:wrap}
-  .demos-head h3{margin:0;font-size:22px;font-weight:500;letter-spacing:-.015em}
-  .demos-head p{margin:0;font-size:13.5px;color:var(--muted);max-width:500px;line-height:1.55}
-  .demos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-  .demo-card{display:block;text-decoration:none;color:inherit}
-  .demo-thumb{aspect-ratio:4/5;border-radius:22px;overflow:hidden;background:#d6ccc2;border:1px solid var(--line-2)}
-  .demo-thumb img{width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
-  .demo-card:hover .demo-thumb img{transform:scale(1.04)}
-  .demo-cap{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:12px;font-size:14.5px;font-weight:500}
-  .demo-cap span{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--muted);white-space:nowrap}
-  .demo-cap .ico{width:15px;height:15px;transition:transform .2s}
-  .demo-card:hover .demo-cap .ico{transform:translateX(3px)}
+  /* ---------- works ---------- */
+  .works{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+  .work-card{display:block;text-decoration:none;color:inherit}
+  .work-thumb{aspect-ratio:4/5;border-radius:22px;overflow:hidden;background:#d6ccc2;border:1px solid var(--line-2);box-shadow:0 16px 38px rgba(48,34,24,.08)}
+  .work-thumb img{width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+  .work-card:hover .work-thumb img{transform:scale(1.04)}
+  .work-cap{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:13px}
+  .work-cap b{display:block;font-size:15px;font-weight:600;letter-spacing:-.01em}
+  .work-cap small{display:block;margin-top:2px;font-size:12.5px;color:var(--muted)}
+  .work-open{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--muted);white-space:nowrap}
+  .work-open .ico{width:15px;height:15px;transition:transform .2s}
+  .work-card:hover .work-open{color:var(--ink)}
+  .work-card:hover .work-open .ico{transform:translateX(3px)}
 
   /* ---------- services ---------- */
   .services{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-  .services.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .services.one{grid-template-columns:minmax(0,560px)}
   .service{
     display:flex;flex-direction:column;padding:26px;border-radius:24px;min-height:196px;
     background:var(--card);border:1px solid var(--line-2);transition:transform .2s,border-color .2s,box-shadow .2s;
@@ -314,12 +274,18 @@
 
   /* ---------- banner ---------- */
   .banner{
-    position:relative;margin-top:82px;border-radius:var(--r-lg);overflow:hidden;min-height:330px;
-    display:flex;align-items:center;background:#3a2e26;color:#fffdf9;box-shadow:0 30px 70px rgba(48,34,24,.16);
+    position:relative;margin-top:82px;border-radius:var(--r-lg);overflow:hidden;min-height:300px;
+    display:flex;align-items:center;color:#fffdf9;box-shadow:0 30px 70px rgba(48,34,24,.16);
+    background:
+      radial-gradient(620px 340px at 88% 18%, rgba(168,98,63,.52), transparent 66%),
+      radial-gradient(480px 300px at 6% 100%, rgba(255,236,214,.12), transparent 62%),
+      linear-gradient(135deg,#362e29 0%,#241f1c 100%);
   }
-  .banner img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-  .banner::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg, rgba(33,25,20,.82) 0%, rgba(36,27,21,.58) 44%, rgba(36,27,21,.1) 100%)}
   .banner-copy{position:relative;z-index:2;padding:52px 60px;max-width:640px}
+  .banner-star{
+    position:absolute;right:5%;top:50%;width:300px;height:300px;margin-top:-150px;
+    color:#f4e6d8;opacity:.09;transform:rotate(12deg);pointer-events:none;
+  }
   .banner h2{margin:0 0 12px;color:#fffdf9;font-size:clamp(28px,3.4vw,42px);font-weight:300;letter-spacing:-.02em}
   .banner p{margin:0 0 26px;font-size:16.5px;line-height:1.6;color:rgba(255,250,244,.88);max-width:440px}
 
@@ -359,21 +325,21 @@
     .nav-links.open{display:flex}
     .nav-links a{padding:13px 16px;border-radius:14px;font-size:15px}
     .menu-btn{display:grid}
-    .catalog{grid-template-columns:300px minmax(0,1fr);gap:22px}
     .feature{padding:2px 16px}
     .feature b{font-size:13.5px}
     .feature span{font-size:12px}
   }
   @media (max-width:900px){
-    .hero-slider{height:540px}
-    .hero-copy{padding:44px 40px 70px;max-width:620px}
-    .hero-dots{left:40px;bottom:28px}
+    .hero-card{grid-template-columns:1fr;min-height:0}
+    .hero-copy{padding:44px 40px 6px;max-width:none}
+    .hero-stage{width:100%;max-width:560px;min-height:430px;margin:0 auto}
+    .hero-shot.shot-blue,.hero-shot.shot-2027{width:clamp(150px,27vw,220px)}
+    .hero-shot.shot-blue{top:96px}
+    .hero-shot.shot-2027{top:44px}
+    .hero-shot.shot-pink{width:clamp(170px,30vw,240px);top:70px}
     .features{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:18px;padding:20px 12px}
     .feature:nth-child(3){border-left:0}
-    .catalog{grid-template-columns:1fr;gap:28px}
-    .promo{min-height:0;height:330px}
-    .tariffs,.services,.services.two,.steps,.demos,.wb-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
-    .tariffs .tariff.hit{transform:none}
+    .tariffs,.services,.steps,.works,.wb-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
     .banner-copy{padding:40px 36px}
   }
   @media (max-width:640px){
@@ -384,42 +350,39 @@
     .logo .ico{width:19px;height:19px}
     .icon-btn{width:38px;height:38px}
     .nav-links{top:60px}
-    .hero-slider{height:600px;border-radius:26px}
-    .hero-slide::after{background:linear-gradient(180deg, rgba(33,25,20,.5) 0%, rgba(33,25,20,.34) 34%, rgba(33,25,20,.78) 100%)}
-    .hero-copy{padding:26px 24px 74px;justify-content:flex-end;max-width:none}
-    .hero h1{font-size:40px;margin-top:16px}
-    .hero-text{font-size:15.5px;margin-top:14px}
+    .hero-card{border-radius:26px}
+    .hero-copy{padding:30px 22px 4px}
+    .hero h1{font-size:36px;margin-top:16px}
+    .hero-text{font-size:15px;margin-top:14px}
     .hero-actions{margin-top:22px;gap:10px}
+    .hero-meta{margin-top:18px;gap:8px 12px}
     .btn{padding:14px 22px;font-size:14.5px}
-    .hero-price{padding:12px 16px;font-size:14.5px}
-    .hero-dots{left:24px;bottom:26px}
+    .hero-price{padding:9px 15px;font-size:14.5px}
+    .hero-stage{min-height:360px}
+    .hero-shot{border-radius:14px}
+    .hero-shot.shot-blue,.hero-shot.shot-2027{width:45%}
+    .hero-shot.shot-blue{left:1%;top:96px}
+    .hero-shot.shot-2027{right:1%;top:34px}
+    .hero-shot.shot-pink{width:52%;top:60px}
     .features{margin-top:14px;border-radius:22px;padding:18px 12px;gap:16px 0}
     .feature{padding:0 10px;gap:10px;align-items:flex-start}
     .feature .ico{width:24px;height:24px;margin-top:1px}
     .feature b{font-size:13px}
     .feature span{font-size:11.5px}
-    .catalog{margin-top:22px}
-    .promo{height:260px}
-    .promo-copy h3{font-size:25px}
-    .products{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px}
-    .p-img{border-radius:18px}
-    .p-body h3{font-size:15px}
-    .p-desc{font-size:12px;min-height:35px}
     .price{font-size:16.5px}
     .bag-btn{width:36px;height:36px}
-    .popular-head h2{font-size:25px}
     .section{margin-top:64px}
     .sec-head{margin-bottom:24px}
     .sec-head p{font-size:15px}
-    .tariffs,.services,.services.two,.steps,.demos,.wb-gallery,.faq{grid-template-columns:1fr}
+    .tariffs,.services,.services.one,.steps,.works,.wb-gallery,.faq{grid-template-columns:1fr}
     .tariff .price{font-size:36px}
     .service{min-height:0}
+    .work-cap{margin-top:11px}
     .wb-wrap{margin-top:34px}
     .banner{margin-top:64px;border-radius:26px;min-height:0}
-    .banner::after{background:linear-gradient(180deg, rgba(33,25,20,.42) 0%, rgba(33,25,20,.8) 100%)}
-    .banner-copy{padding:64px 24px 30px}
+    .banner-copy{padding:40px 24px 36px}
+    .banner-star{width:200px;height:200px;margin-top:-100px;right:-56px}
     .banner p{font-size:15px}
-    .demos-head{margin-top:38px}
     footer{margin-top:64px;padding-bottom:32px}
     .faq summary{padding:18px 20px;font-size:15px}
     .faq details p{padding:0 20px 20px}
@@ -427,8 +390,7 @@
     .lb-close{right:4px;top:4px}
   }
   @media (max-width:380px){
-    .hero h1{font-size:35px}
-    .products{gap:16px 10px}
+    .hero h1{font-size:32px}
   }
   @media (prefers-reduced-motion:reduce){
     html{scroll-behavior:auto}
@@ -444,7 +406,6 @@
   <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></symbol>
   <symbol id="i-plane" viewBox="0 0 24 24"><path d="M21 3L3 10.5l7.2 2.8L13 20.5 21 3z"/><path d="M10.2 13.3L21 3"/></symbol>
   <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5.5 8.5h13l1 11.5h-15l1-11.5z"/><path d="M9 8.5V7a3 3 0 0 1 6 0v1.5"/></symbol>
-  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20.2S4.5 15.7 4.5 10.4A4.1 4.1 0 0 1 12 7.8a4.1 4.1 0 0 1 7.5 2.6c0 5.3-7.5 9.8-7.5 9.8z"/></symbol>
   <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3.5 7h17M3.5 12h17M3.5 17h17"/></symbol>
   <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.3 4.3L19 7"/></symbol>
@@ -454,7 +415,6 @@
   <symbol id="i-gift" viewBox="0 0 24 24"><rect x="3.5" y="8.5" width="17" height="11.5" rx="2"/><path d="M3.5 12.5h17M12 8.5V20"/><path d="M12 8.5C9.5 4.5 6 5 6 7c0 1.2 2.5 1.5 6 1.5zm0 0c2.5-4 6-3.5 6-1.5 0 1.2-2.5 1.5-6 1.5z"/></symbol>
   <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 12l9 5 9-5"/><path d="M3 16l9 5 9-5"/></symbol>
   <symbol id="i-photo" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="8.5" cy="10" r="1.5"/><path d="M21 15l-4.5-4.5L7 19"/></symbol>
-  <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5.5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="18.5" r="2.5"/><path d="M8.2 10.8l7.6-4.1M8.2 13.2l7.6 4.1"/></symbol>
   <symbol id="i-layout" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M9 9v11"/></symbol>
   <symbol id="i-megaphone" viewBox="0 0 24 24"><path d="M3 10v4l4 1 9 4V5L7 9l-4 1z"/><path d="M16 8.5a4 4 0 0 1 0 7"/><path d="M7 15v4h3"/></symbol>
 </svg>
@@ -468,10 +428,10 @@
         <svg class="ico"><use href="#i-menu"/></svg>
       </button>
       <nav class="nav-links" id="navLinks" aria-label="Основное меню">
-        <a href="#catalog">Каталог</a>
+        <a href="#raboty">Работы</a>
+        <a href="#podarki">Цены</a>
         <a href="#foto">Фото</a>
         <a href="#kartochki">Карточки WB</a>
-        <a href="#how">Как заказать</a>
         <a href="#faq">Вопросы</a>
       </nav>
     </div>
@@ -494,48 +454,30 @@
 
   <!-- HERO -->
   <section class="hero wrap" aria-label="Главное">
-    <div class="hero-slider" id="heroSlider">
-      <article class="hero-slide is-active">
-        <img class="hero-bg" src="images/hero-1.jpg" alt="Подарочные коробки с лентами и сухоцветами на тёплом столе" width="1600" height="800" fetchpriority="high">
-        <div class="hero-copy">
-          <span class="hero-tag">сайты-поздравления</span>
-          <h1>Подарок<br>в каждой детали</h1>
-          <p class="hero-text">Персональный сайт-поздравление с вашими фото, словами и музыкой. Открывается по ссылке — готово за 1 день.</p>
-          <div class="hero-actions">
-            <a class="btn btn-light" href="#catalog">Перейти в каталог <svg class="ico"><use href="#i-arrow"/></svg></a>
-            <span class="hero-price">от 400 ₽</span>
-          </div>
+    <div class="hero-card">
+      <div class="hero-copy">
+        <span class="hero-tag">сайты-поздравления</span>
+        <h1>Подарок, который открывается по ссылке</h1>
+        <p class="hero-text">Персональный сайт-поздравление с вашими фото, тёплыми словами и музыкой. В любом стиле — от нежного до ретро. Готово за 1 день.</p>
+        <div class="hero-actions">
+          <a class="btn btn-light" href="https://t.me/PreferredGifts_bot" target="_blank" rel="noopener">Заказать в Telegram <svg class="ico"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-glass" href="#raboty">Смотреть работы</a>
         </div>
-      </article>
-      <article class="hero-slide">
-        <img class="hero-bg" src="images/hero-2.jpg" alt="Сухоцветы, украшения и чашка кофе на светлой ткани" width="1600" height="800" loading="lazy">
-        <div class="hero-copy">
-          <span class="hero-tag">фото и коллажи</span>
-          <h1>Тёплые<br>воспоминания</h1>
-          <p class="hero-text">Соберу коллаж из ваших фото, оформлю соцсети или сделаю открытку — для печати, сторис или личного сайта.</p>
-          <div class="hero-actions">
-            <a class="btn btn-light" href="#foto">Смотреть услуги <svg class="ico"><use href="#i-arrow"/></svg></a>
-            <span class="hero-price">от 300 ₽</span>
-          </div>
+        <div class="hero-meta">
+          <span class="hero-price">от 400 ₽</span>
+          <span>готово за 1 день · правки включены</span>
         </div>
-      </article>
-      <article class="hero-slide">
-        <img class="hero-bg" src="images/hero-3.jpg" alt="Лампа, книги и свеча в тёплом бежевом интерьере" width="1600" height="800" loading="lazy">
-        <div class="hero-copy">
-          <span class="hero-tag">карточки WB и Ozon</span>
-          <h1>Карточки,<br>которые продают</h1>
-          <p class="hero-text">Инфографика главного фото, комплект слайдов и баннеры. Покажу выгоды товара понятно и красиво.</p>
-          <div class="hero-actions">
-            <a class="btn btn-light" href="#kartochki">Смотреть примеры <svg class="ico"><use href="#i-arrow"/></svg></a>
-            <span class="hero-price">от 500 ₽</span>
-          </div>
-        </div>
-      </article>
-
-      <div class="hero-dots" role="tablist" aria-label="Слайды">
-        <button class="hero-dot is-active" type="button" role="tab" aria-label="Сайты-поздравления" aria-selected="true"></button>
-        <button class="hero-dot" type="button" role="tab" aria-label="Фото и коллажи" aria-selected="false"></button>
-        <button class="hero-dot" type="button" role="tab" aria-label="Карточки для WB и Ozon" aria-selected="false"></button>
+      </div>
+      <div class="hero-stage" aria-label="Наши работы">
+        <a class="hero-shot shot-blue" href="demo/index.html" target="_blank" rel="noopener" aria-label="Открыть работу: синий зимний сайт">
+          <img src="images/demo-blue.jpg" alt="Наша работа: сайт-поздравление с Новым годом в синем зимнем стиле" width="720" height="900" fetchpriority="high">
+        </a>
+        <a class="hero-shot shot-2027" href="2027/index.html" target="_blank" rel="noopener" aria-label="Открыть работу: предсказание на 2027 год">
+          <img src="images/demo-2027.jpg" alt="Наша работа: интерактивное предсказание на 2027 год" width="720" height="900" loading="lazy">
+        </a>
+        <a class="hero-shot shot-pink" href="pink-demo/index.html" target="_blank" rel="noopener" aria-label="Открыть работу: нежно-розовый сайт-подарок">
+          <img src="images/demo-pink.jpg" alt="Наша работа: нежно-розовый сайт-подарок на день рождения" width="720" height="900" fetchpriority="high">
+        </a>
       </div>
     </div>
 
@@ -547,90 +489,34 @@
     </div>
   </section>
 
-  <!-- CATALOG / POPULAR -->
-  <section class="wrap catalog" id="catalog" aria-label="Популярное">
-    <a class="promo reveal" href="#podarki">
-      <img src="images/promo.jpg" alt="Открытая подарочная коробка с сухоцветами" width="900" height="1200" loading="lazy">
-      <span class="promo-copy">
-        <h3>Для ваших тёплых поводов</h3>
-        <span>Смотреть подарки <svg class="ico"><use href="#i-arrow"/></svg></span>
-      </span>
-    </a>
-
-    <div class="popular">
-      <div class="popular-head reveal">
-        <h2>Популярное</h2>
-        <a class="link-more" href="#podarki">Смотреть всё <svg class="ico"><use href="#i-arrow"/></svg></a>
-      </div>
-      <div class="products">
-        <article class="product reveal">
-          <div class="p-img">
-            <img src="images/tile-1.jpg" alt="Подарок с атласной лентой" width="900" height="1125" loading="lazy">
-            <button class="heart" type="button" aria-pressed="false" aria-label="В избранное: Сайт-открытка" data-fav="card"><svg class="ico"><use href="#i-heart"/></svg></button>
-          </div>
-          <div class="p-body">
-            <h3><a href="#podarki">Сайт-открытка</a></h3>
-            <p class="p-desc">до 4 фото, текст, 8-битная мелодия</p>
-            <div class="p-buy">
-              <span class="price">400 ₽</span>
-              <a class="bag-btn" href="https://t.me/PreferredGifts_bot" target="_blank" rel="noopener" aria-label="Заказать «Сайт-открытку» в Telegram-боте" title="Заказать"><svg class="ico"><use href="#i-bag"/></svg></a>
-            </div>
-          </div>
-        </article>
-
-        <article class="product reveal">
-          <div class="p-img">
-            <img src="images/tile-2.jpg" alt="Подарочная корзина с белыми лентами" width="900" height="1125" loading="lazy">
-            <span class="badge">Хит</span>
-            <button class="heart" type="button" aria-pressed="false" aria-label="В избранное: Сайт-подарок" data-fav="gift"><svg class="ico"><use href="#i-heart"/></svg></button>
-          </div>
-          <div class="p-body">
-            <h3><a href="#podarki">Сайт-подарок</a></h3>
-            <p class="p-desc">10 фото с подписями, музыка, комментарии</p>
-            <div class="p-buy">
-              <span class="price">900 ₽</span>
-              <a class="bag-btn" href="https://t.me/PreferredGifts_bot" target="_blank" rel="noopener" aria-label="Заказать «Сайт-подарок» в Telegram-боте" title="Заказать"><svg class="ico"><use href="#i-bag"/></svg></a>
-            </div>
-          </div>
-        </article>
-
-        <article class="product reveal">
-          <div class="p-img">
-            <img src="images/tile-3.jpg" alt="Белые подарочные коробки с цветами" width="900" height="1125" loading="lazy">
-            <button class="heart" type="button" aria-pressed="false" aria-label="В избранное: Премиум-сайт" data-fav="premium"><svg class="ico"><use href="#i-heart"/></svg></button>
-          </div>
-          <div class="p-body">
-            <h3><a href="#podarki">Премиум-сайт</a></h3>
-            <p class="p-desc">своя тема, стихи, 2 круга правок</p>
-            <div class="p-buy">
-              <span class="price">1 900 ₽</span>
-              <a class="bag-btn" href="https://t.me/PreferredGifts_bot" target="_blank" rel="noopener" aria-label="Заказать «Премиум-сайт» в Telegram-боте" title="Заказать"><svg class="ico"><use href="#i-bag"/></svg></a>
-            </div>
-          </div>
-        </article>
-
-        <article class="product reveal">
-          <div class="p-img">
-            <img src="images/tile-4.jpg" alt="Фотографии полароид на деревянном столе" width="900" height="1125" loading="lazy">
-            <button class="heart" type="button" aria-pressed="false" aria-label="В избранное: Коллаж из фото" data-fav="collage"><svg class="ico"><use href="#i-heart"/></svg></button>
-          </div>
-          <div class="p-body">
-            <h3><a href="#foto">Коллаж из фото</a></h3>
-            <p class="p-desc">для печати, сторис или личного сайта</p>
-            <div class="p-buy">
-              <span class="price">от 300 ₽</span>
-              <a class="bag-btn" href="https://t.me/PreferredGifts_bot" target="_blank" rel="noopener" aria-label="Заказать коллаж из фото в Telegram-боте" title="Заказать"><svg class="ico"><use href="#i-bag"/></svg></a>
-            </div>
-          </div>
-        </article>
-      </div>
+  <!-- WORKS -->
+  <section class="wrap section" id="raboty" aria-label="Наши работы">
+    <div class="sec-head reveal">
+      <div class="kicker">Наши работы</div>
+      <h2>Сайты, которые уже можно открыть</h2>
+      <p>Это наши примеры сайтов-поздравлений — нажмите на любой, и он откроется целиком. В демо использованы стоковые фото и вымышленные имена, а на вашем сайте будут ваши фото, слова и музыка.</p>
     </div>
+    <div class="works">
+      <a class="work-card reveal" href="pink-demo/index.html" target="_blank" rel="noopener">
+        <div class="work-thumb"><img src="images/demo-pink.jpg" alt="Сайт-подарок на день рождения в нежно-розовом стиле" width="720" height="900" loading="lazy"></div>
+        <div class="work-cap"><div><b>Нежно-розовый</b><small>день рождения · стиль MySpace 2006</small></div><span class="work-open">Открыть <svg class="ico"><use href="#i-arrow"/></svg></span></div>
+      </a>
+      <a class="work-card reveal" href="demo/index.html" target="_blank" rel="noopener">
+        <div class="work-thumb"><img src="images/demo-blue.jpg" alt="Сайт-поздравление с Новым годом в синем зимнем стиле" width="720" height="900" loading="lazy"></div>
+        <div class="work-cap"><div><b>Синий зимний</b><small>Новый год · стиль MySpace 2006</small></div><span class="work-open">Открыть <svg class="ico"><use href="#i-arrow"/></svg></span></div>
+      </a>
+      <a class="work-card reveal" href="2027/index.html" target="_blank" rel="noopener">
+        <div class="work-thumb"><img src="images/demo-2027.jpg" alt="Интерактивная страница-предсказание на 2027 год" width="720" height="900" loading="lazy"></div>
+        <div class="work-cap"><div><b>Предсказание 2027</b><small>интерактив · Новый год</small></div><span class="work-open">Открыть <svg class="ico"><use href="#i-arrow"/></svg></span></div>
+      </a>
+    </div>
+    <p class="note">Хотите такой же сайт, но со своими фото, именами и словами? Напишите в <a href="https://t.me/PreferredGifts_bot" target="_blank" rel="noopener">Telegram-бот</a> — соберу под ваш повод и стиль.</p>
   </section>
 
-  <!-- SITES -->
+  <!-- SITES / TARIFFS -->
   <section class="wrap section" id="podarki">
     <div class="sec-head reveal">
-      <div class="kicker">Подарки</div>
+      <div class="kicker">Цены</div>
       <h2>Сайт-поздравление под ключ</h2>
       <p>Персональная страница-подарок с вашими фото, текстом и музыкой. Открывается по ссылке с телефона и компьютера. Стиль подберу под повод и человека: нежный, яркий, минимализм, ретро (например, MySpace 2006) — любой.</p>
     </div>
@@ -641,8 +527,8 @@
         <p class="t-sub">тёплое поздравление по ссылке</p>
         <div class="price">400 ₽</div>
         <ul>
-          <li><svg class="ico"><use href="#i-check"/></svg>До 4 ваших фото</li>
-          <li><svg class="ico"><use href="#i-check"/></svg>Текст поздравления — помогу написать</li>
+          <li><svg class="ico"><use href="#i-check"/></svg>4 ваших фото</li>
+          <li><svg class="ico"><use href="#i-check"/></svg>Ваши пожелания: текст, стиль, мелодия</li>
           <li><svg class="ico"><use href="#i-check"/></svg>8-битная мелодия</li>
           <li><svg class="ico"><use href="#i-check"/></svg>Ссылка на сайт</li>
         </ul>
@@ -655,76 +541,36 @@
         <p class="t-sub">самый популярный тариф</p>
         <div class="price">900 ₽</div>
         <ul>
-          <li><svg class="ico"><use href="#i-check"/></svg>10 фото и подписи к каждому</li>
-          <li><svg class="ico"><use href="#i-check"/></svg>Индивидуальный текст поздравления</li>
-          <li><svg class="ico"><use href="#i-check"/></svg>Музыка и комментарии</li>
+          <li><svg class="ico"><use href="#i-check"/></svg>10 фото с подписями</li>
+          <li><svg class="ico"><use href="#i-check"/></svg>Музыка</li>
+          <li><svg class="ico"><use href="#i-check"/></svg>Другие ваши пожелания тоже вставим — текст, стиль, комментарии</li>
           <li><svg class="ico"><use href="#i-check"/></svg>Ссылка на сайт</li>
         </ul>
         <a class="btn btn-light" href="https://t.me/PreferredGifts_bot" target="_blank" rel="noopener">Заказать подарок <svg class="ico"><use href="#i-arrow"/></svg></a>
       </div>
-
-      <div class="tariff reveal">
-        <h3>Премиум</h3>
-        <p class="t-sub">полностью индивидуально</p>
-        <div class="price">1 900 ₽</div>
-        <ul>
-          <li><svg class="ico"><use href="#i-check"/></svg>Всё из тарифа «Подарок»</li>
-          <li><svg class="ico"><use href="#i-check"/></svg>Индивидуальная тема и цвета под ваш стиль</li>
-          <li><svg class="ico"><use href="#i-check"/></svg>Поздравление в стихах или расширенный текст</li>
-          <li><svg class="ico"><use href="#i-check"/></svg>2 круга правок</li>
-        </ul>
-        <a class="btn btn-outline" href="https://t.me/PreferredGifts_bot" target="_blank" rel="noopener">Заказать <svg class="ico"><use href="#i-arrow"/></svg></a>
-      </div>
     </div>
-
-    <div class="demos-head reveal">
-      <h3>Живые примеры</h3>
-      <p>В демо — только стоковые фото. Ваши фото, имена и слова появятся только на вашем сайте.</p>
-    </div>
-    <div class="demos">
-      <a class="demo-card reveal" href="demo/index.html" target="_blank" rel="noopener">
-        <div class="demo-thumb"><img src="images/demo-blue.jpg" alt="Пример сайта-поздравления в синем зимнем стиле" width="720" height="900" loading="lazy"></div>
-        <div class="demo-cap">Синий зимний <span>Открыть <svg class="ico"><use href="#i-arrow"/></svg></span></div>
-      </a>
-      <a class="demo-card reveal" href="pink-demo/index.html" target="_blank" rel="noopener">
-        <div class="demo-thumb"><img src="images/demo-pink.jpg" alt="Пример сайта-поздравления в нежно-розовом стиле" width="720" height="900" loading="lazy"></div>
-        <div class="demo-cap">Нежно-розовый <span>Открыть <svg class="ico"><use href="#i-arrow"/></svg></span></div>
-      </a>
-      <a class="demo-card reveal" href="2027/index.html" target="_blank" rel="noopener">
-        <div class="demo-thumb"><img src="images/demo-2027.jpg" alt="Интерактивная страница-предсказание на 2027 год" width="720" height="900" loading="lazy"></div>
-        <div class="demo-cap">Предсказание 2027 <span>Открыть <svg class="ico"><use href="#i-arrow"/></svg></span></div>
-      </a>
-    </div>
+    <p class="note">Не уверены, какой тариф выбрать? Напишите в <a href="https://t.me/PreferredGifts_bot" target="_blank" rel="noopener">Telegram-бот</a> — подскажу и помогу написать текст поздравления.</p>
   </section>
 
   <!-- PHOTO -->
   <section class="wrap section" id="foto">
     <div class="sec-head reveal">
-      <div class="kicker">Фото и коллажи</div>
-      <h2>Фото-подарки и оформление</h2>
-      <p>Не только сайт: соберу коллаж или открытку из ваших фото и оформлю соцсети. Срок — от 1 дня.</p>
+      <div class="kicker">Фото</div>
+      <h2>Коллаж из ваших фото</h2>
+      <p>Соберу ваши фотографии в один красивый коллаж — для печати, сторис или личного сайта. Срок — от 1 дня.</p>
     </div>
-    <div class="services two">
+    <div class="services one">
       <div class="service reveal">
         <div class="s-ico"><svg class="ico"><use href="#i-photo"/></svg></div>
         <h3>Коллаж из фото</h3>
-        <p>Для печати, сторис или личного сайта</p>
+        <p>Для печати, сторис или личного сайта. Формат и стиль — на ваш выбор.</p>
         <div class="s-bottom">
           <span class="price">от 300 ₽</span>
           <a class="bag-btn" href="https://t.me/PreferredGifts_bot" target="_blank" rel="noopener" aria-label="Заказать коллаж из фото" title="Заказать"><svg class="ico"><use href="#i-bag"/></svg></a>
         </div>
       </div>
-      <div class="service reveal">
-        <div class="s-ico"><svg class="ico"><use href="#i-share"/></svg></div>
-        <h3>Оформление соцсетей</h3>
-        <p>Аватар, шапка профиля, шаблон сторис</p>
-        <div class="s-bottom">
-          <span class="price">от 400 ₽</span>
-          <a class="bag-btn" href="https://t.me/PreferredGifts_bot" target="_blank" rel="noopener" aria-label="Заказать оформление соцсетей" title="Заказать"><svg class="ico"><use href="#i-bag"/></svg></a>
-        </div>
-      </div>
     </div>
-    <p class="note">Фото присылаете в Telegram-боте — готовые коллажи и макеты получаете обратно за 1–2 дня. <b>Первый заказ — скидка 20%</b> за отзыв.</p>
+    <p class="note">Фото присылаете в Telegram-боте — готовый коллаж получаете обратно за 1–2 дня. <b>Первый заказ — скидка 20%</b> за отзыв.</p>
   </section>
 
   <!-- MARKETPLACES -->
@@ -732,13 +578,13 @@
     <div class="sec-head reveal">
       <div class="kicker">Маркетплейсы</div>
       <h2>Карточки товаров<br>для Wildberries и Ozon</h2>
-      <p>Делаю визуал, который продаёт: главное фото с офферами и слайды с выгодами. Срок — 1–2 дня.</p>
+      <p>Делаю визуал, который продаёт: инфографику главного фото с крупным оффером, выгодами и УТП, слайды с преимуществами и баннеры. Срок — 1–2 дня.</p>
     </div>
     <div class="services">
       <div class="service reveal">
         <div class="s-ico"><svg class="ico"><use href="#i-layers"/></svg></div>
         <h3>Инфографика главного фото</h3>
-        <p>Крупный оффер, выгоды, УТП</p>
+        <p>Крупный оффер, выгоды, УТП — всё на первом слайде</p>
         <div class="s-bottom">
           <span class="price">от 500 ₽ <small>/ слайд</small></span>
           <a class="bag-btn" href="https://t.me/PreferredGifts_bot" target="_blank" rel="noopener" aria-label="Заказать инфографику главного фото" title="Заказать"><svg class="ico"><use href="#i-bag"/></svg></a>
@@ -797,9 +643,9 @@
   <!-- BANNER -->
   <section class="wrap" aria-label="Заказать подарок">
     <div class="banner reveal">
-      <img src="images/banner.jpg" alt="Тёплый солнечный свет в уютном интерьере" width="1600" height="900" loading="lazy">
+      <svg class="banner-star" aria-hidden="true"><use href="#i-star"/></svg>
       <div class="banner-copy">
-        <h2>Создайте атмосферу тёплого праздника</h2>
+        <h2>Подарите не вещь, а эмоцию</h2>
         <p>Сайт-подарок с вашими фото и музыкой — от 400 ₽, готово за 1 день.</p>
         <a class="btn btn-light" href="https://t.me/PreferredGifts_bot" target="_blank" rel="noopener">Заказать в Telegram <svg class="ico"><use href="#i-arrow"/></svg></a>
       </div>
@@ -843,12 +689,16 @@
         <p>Откройте Telegram-бота <b>@PreferredGifts_bot</b>, нажмите «Старт» и следуйте подсказкам. Можно сразу написать, какой подарок или карточки нужны.</p>
       </details>
       <details class="reveal">
+        <summary>Чем отличаются «Открытка» и «Подарок»?</summary>
+        <p>«Открытка» (400 ₽) — 4 ваших фото и ваши пожелания: текст, стиль, мелодия. «Подарок» (900 ₽) — 10 фото с подписями, музыка и другие ваши пожелания тоже вставим.</p>
+      </details>
+      <details class="reveal">
         <summary>Сколько ждать?</summary>
         <p>Сайты-поздравления и коллажи обычно готовы за 1 день, карточки для маркетплейсов — за 1–2 дня. Точный срок зависит от объёма работы.</p>
       </details>
       <details class="reveal">
         <summary>А если что-то не понравится?</summary>
-        <p>Правки включены — дорабатываем до результата. В тарифе «Премиум» дополнительно входят 2 круга правок.</p>
+        <p>Правки включены — дорабатываем до результата.</p>
       </details>
       <details class="reveal">
         <summary>Можно без своих фото?</summary>
@@ -861,9 +711,10 @@
 
 <footer>
   <div class="wrap foot">
-    <span>© 2026 preferred gifts · сайты-поздравления, фото-подарки и карточки для WB / Ozon</span>
+    <span>© 2026 preferred gifts · сайты-поздравления, коллажи и карточки для WB / Ozon</span>
     <span class="foot-links">
       <a href="https://t.me/PreferredGifts_bot" target="_blank" rel="noopener">Telegram-бот</a>
+      <a href="#raboty">Работы</a>
       <a href="demo/index.html" target="_blank" rel="noopener">Демо</a>
       <a href="2027/index.html" target="_blank" rel="noopener">Предсказание 2027</a>
     </span>
@@ -907,50 +758,6 @@
     if(navLinks.classList.contains("open") && !e.target.closest(".nav-left")) closeMenu();
   });
   document.addEventListener("keydown", function(e){ if(e.key === "Escape") closeMenu(); });
-
-  /* hero slider */
-  var slider = document.getElementById("heroSlider");
-  var slides = Array.prototype.slice.call(slider.querySelectorAll(".hero-slide"));
-  var dots = Array.prototype.slice.call(slider.querySelectorAll(".hero-dot"));
-  var idx = 0, timer = null;
-  function go(n){
-    idx = (n + slides.length) % slides.length;
-    slides.forEach(function(s, i){ s.classList.toggle("is-active", i === idx); });
-    dots.forEach(function(d, i){
-      d.classList.toggle("is-active", i === idx);
-      d.setAttribute("aria-selected", i === idx ? "true" : "false");
-    });
-  }
-  function stop(){ if(timer){ clearInterval(timer); timer = null; } }
-  function start(){
-    stop();
-    if(reduce || slides.length < 2) return;
-    timer = setInterval(function(){ go(idx + 1); }, 6500);
-  }
-  dots.forEach(function(d, i){
-    d.addEventListener("click", function(){ go(i); start(); });
-  });
-  slider.addEventListener("mouseenter", stop);
-  slider.addEventListener("mouseleave", start);
-  slider.addEventListener("focusin", stop);
-  slider.addEventListener("focusout", start);
-  document.addEventListener("visibilitychange", function(){ if(document.hidden) stop(); else start(); });
-  go(0); start();
-
-  /* favourites (heart) */
-  var favs = {};
-  try { favs = JSON.parse(localStorage.getItem("pg_favs") || "{}") || {}; } catch(e){ favs = {}; }
-  Array.prototype.forEach.call(document.querySelectorAll(".heart"), function(btn){
-    var key = btn.getAttribute("data-fav");
-    if(favs[key]) btn.setAttribute("aria-pressed","true");
-    btn.addEventListener("click", function(e){
-      e.preventDefault();
-      var pressed = btn.getAttribute("aria-pressed") === "true";
-      btn.setAttribute("aria-pressed", pressed ? "false" : "true");
-      favs[key] = !pressed;
-      try { localStorage.setItem("pg_favs", JSON.stringify(favs)); } catch(err){}
-    });
-  });
 
   /* WB lightbox */
   var dlg = document.getElementById("lightbox");
