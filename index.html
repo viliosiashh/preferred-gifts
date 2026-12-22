@@ -230,6 +230,7 @@
   /* ---------- services ---------- */
   .services{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
   .services.one{grid-template-columns:minmax(0,560px)}
+  .services.two{grid-template-columns:repeat(2,minmax(0,1fr))}
   .service{
     display:flex;flex-direction:column;padding:26px;border-radius:24px;min-height:196px;
     background:var(--card);border:1px solid var(--line-2);transition:transform .2s,border-color .2s,box-shadow .2s;
@@ -374,7 +375,7 @@
     .section{margin-top:64px}
     .sec-head{margin-bottom:24px}
     .sec-head p{font-size:15px}
-    .tariffs,.services,.services.one,.steps,.works,.wb-gallery,.faq{grid-template-columns:1fr}
+    .tariffs,.services,.services.one,.services.two,.steps,.works,.wb-gallery,.faq{grid-template-columns:1fr}
     .tariff .price{font-size:36px}
     .service{min-height:0}
     .work-cap{margin-top:11px}
@@ -594,40 +595,29 @@
     <div class="sec-head reveal">
       <div class="kicker">Маркетплейсы</div>
       <h2>Карточки товаров<br>для Wildberries и Ozon</h2>
-      <p>Делаю визуал, который продаёт: инфографику главного фото с крупным оффером, выгодами и УТП, слайды с преимуществами и баннеры. Срок — 1–2 дня.</p>
+      <p>Делаю визуал, который продаёт: главное фото с крупным оффером, выгодами и УТП, а также комплект 5–7 слайдов (сценарий, выгоды, характеристики, доверие). Срок — 1–2 дня.</p>
     </div>
-    <div class="services">
+        <div class="services two">
       <div class="service reveal">
         <div class="s-ico"><svg class="ico"><use href="#i-layers"/></svg></div>
-        <h3>Инфографика главного фото</h3>
-        <p>Крупный оффер, выгоды, УТП — всё на первом слайде</p>
+        <h3>Инфографика и слайды для карточки</h3>
+        <p>Главное фото: крупный оффер, выгоды, УТП. Комплект 5–7 слайдов: сценарий, выгоды, характеристики, доверие.</p>
         <div class="s-bottom">
-          <span class="price">от 500 ₽ <small>/ слайд</small></span>
-          <a class="bag-btn" href="https://t.me/PreferredGifts_bot" target="_blank" rel="noopener" aria-label="Заказать инфографику главного фото" title="Заказать"><svg class="ico"><use href="#i-bag"/></svg></a>
+          <span class="price">400 ₽ <small>/ слайд</small></span>
+          <a class="bag-btn" href="https://t.me/PreferredGifts_bot" target="_blank" rel="noopener" aria-label="Заказать инфографику и слайды для карточки" title="Заказать"><svg class="ico"><use href="#i-bag"/></svg></a>
         </div>
       </div>
       <div class="service reveal">
-        <div class="s-ico"><svg class="ico"><use href="#i-layout"/></svg></div>
-        <h3>Комплект 5–7 слайдов</h3>
-        <p>Сценарий, выгоды, характеристики, доверие</p>
-        <div class="s-bottom">
-          <span class="price">600 ₽</span>
-          <a class="bag-btn" href="https://t.me/PreferredGifts_bot" target="_blank" rel="noopener" aria-label="Заказать комплект слайдов" title="Заказать"><svg class="ico"><use href="#i-bag"/></svg></a>
-        </div>
-      </div>
-      <div class="service reveal">
-        <div class="s-ico"><svg class="ico"><use href="#i-megaphone"/></svg></div>
+        <div class="s-ico"><svg class="ico"><use href="#i-spark"/></svg></div>
         <h3>Баннеры и обложки</h3>
-        <p>Для акций, сторис и видео</p>
+        <p>Для магазина и витрины маркетплейса</p>
         <div class="s-bottom">
-          <span class="price">150 ₽</span>
+          <span class="price">от 300 ₽</span>
           <a class="bag-btn" href="https://t.me/PreferredGifts_bot" target="_blank" rel="noopener" aria-label="Заказать баннеры и обложки" title="Заказать"><svg class="ico"><use href="#i-bag"/></svg></a>
         </div>
       </div>
     </div>
-    <p class="note">Первым двум клиентам — <b>скидка 30%</b> за отзыв и разрешение показать работу в портфолио.</p>
-
-    <div class="wb-wrap">
+<div class="wb-wrap">
       <div class="wb-head reveal">
         <h3>Пример карточек для одного товара</h3>
         <p>демо · вымышленный бренд LUMA HOME · нажмите на слайд, чтобы увеличить</p>

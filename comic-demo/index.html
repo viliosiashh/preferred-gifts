@@ -3,212 +3,270 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>С днём рождения! — комикс-подарок</title>
-  <meta name="description" content="Демо: сайт-поздравление в формате комикса.">
+  <title>Комикс-подарок — демо</title>
+  <meta name="description" content="Демо сайта-поздравления в стиле комикса.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Rubik:wght@400;500;700;800&display=swap" rel="stylesheet">
   <style>
     :root{
-      --paper:#fff8ef;
-      --ink:#1f1a17;
-      --yellow:#ffd45a;
-      --pink:#ff8fb7;
-      --blue:#8fd3ff;
-      --mint:#9be3c2;
-      --coral:#ff7a66;
-      --line:3px solid #1f1a17;
-      --shadow:6px 6px 0 #1f1a17;
+      --bg:#f6efdf;
+      --ink:#171717;
+      --yellow:#f7d84a;
+      --red:#ea4b43;
+      --blue:#4ea6e8;
+      --cream:#fff9ef;
+      --line:4px solid #171717;
+      --shadow:8px 8px 0 #171717;
     }
     *{box-sizing:border-box}
     html{scroll-behavior:smooth}
     body{
-      margin:0;color:var(--ink);font-family:"Nunito",system-ui,sans-serif;overflow-x:hidden;
-      background:
-        radial-gradient(circle at 1px 1px, rgba(31,26,23,.08) 1.2px, transparent 1.2px) 0 0/18px 18px,
-        linear-gradient(180deg,#fffdf8 0%, #fff3df 100%);
+      margin:0;background:var(--bg);color:var(--ink);font-family:"Rubik",system-ui,sans-serif;overflow-x:hidden;
+      background-image:
+        radial-gradient(circle at 1px 1px, rgba(23,23,23,.10) 1.4px, transparent 1.4px),
+        radial-gradient(circle at 10px 10px, rgba(234,75,67,.05) 1.4px, transparent 1.4px);
+      background-size:18px 18px, 18px 18px;
     }
     img{display:block;width:100%;height:100%;object-fit:cover}
-    .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
-    .hero{padding:28px 0 10px}
-    .badge{
-      display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border:var(--line);border-radius:999px;
-      background:#fff;font-weight:800;font-size:14px;box-shadow:4px 4px 0 #1f1a17;transform:rotate(-2deg);
+    a{color:inherit}
+    .wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+
+    .top{
+      padding:18px 0 0;
     }
-    .hero-card{
-      margin-top:18px;border:var(--line);border-radius:28px;background:var(--yellow);box-shadow:10px 10px 0 #1f1a17;
-      padding:34px 28px 30px;position:relative;overflow:hidden;
+    .topbar{
+      display:flex;align-items:center;justify-content:space-between;gap:16px;
+      padding:14px 20px;border:var(--line);background:var(--cream);box-shadow:6px 6px 0 #171717;
     }
-    .hero-card:before{
-      content:"";position:absolute;inset:-40px auto auto -40px;width:220px;height:220px;border-radius:50%;
-      background:rgba(255,255,255,.35);
+    .brand{font-family:"Bangers",cursive;font-size:34px;letter-spacing:.03em;line-height:1}
+    .brand span{color:var(--red)}
+    .top-pill{
+      padding:10px 16px;border:3px solid #171717;background:var(--yellow);font-weight:800;font-size:13px;
+      text-transform:uppercase;letter-spacing:.06em;
     }
-    .kicker{font-weight:800;font-size:15px;letter-spacing:.08em;text-transform:uppercase;margin:0 0 10px;position:relative}
+
+    .hero{
+      padding:28px 0 18px;
+    }
+    .hero-grid{
+      display:grid;grid-template-columns:1.05fr .95fr;gap:22px;align-items:stretch;
+    }
+    .hero-left{
+      border:var(--line);background:var(--yellow);box-shadow:var(--shadow);padding:34px 30px 30px;position:relative;overflow:hidden;
+      min-height:420px;
+    }
+    .hero-left:before{
+      content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;
+      background:rgba(234,75,67,.16);border:4px solid rgba(23,23,23,.08);
+    }
+    .hero-left:after{
+      content:"";position:absolute;left:-30px;bottom:-30px;width:180px;height:180px;border-radius:50%;
+      background:rgba(78,166,232,.18);
+    }
+    .eyebrow{
+      display:inline-block;padding:10px 16px;border:3px solid #171717;background:#fff;font-weight:800;font-size:14px;
+      text-transform:uppercase;letter-spacing:.06em;transform:rotate(-2deg);box-shadow:4px 4px 0 #171717;position:relative;
+    }
     h1{
-      margin:0;font-family:"Bangers",cursive;font-size:clamp(54px,9vw,112px);line-height:.92;letter-spacing:.02em;
-      text-shadow:4px 4px 0 #fff, 7px 7px 0 rgba(31,26,23,.12);position:relative;
+      margin:22px 0 0;font-family:"Bangers",cursive;font-size:clamp(64px,8vw,118px);line-height:.88;letter-spacing:.02em;
+      text-shadow:4px 4px 0 #fff, 7px 7px 0 rgba(23,23,23,.12);position:relative;
+      max-width:760px;
     }
-    .hero p{margin:16px 0 0;max-width:700px;font-size:clamp(18px,2.4vw,24px);line-height:1.45;font-weight:700;position:relative}
-    .hero-row{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:24px;position:relative}
+    h1 .red{color:var(--red)}
+    .hero-text{margin:22px 0 0;max-width:560px;font-size:20px;line-height:1.5;font-weight:500;position:relative}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px;position:relative}
     .btn{
-      display:inline-flex;align-items:center;justify-content:center;padding:16px 28px;border-radius:16px;border:var(--line);
-      background:var(--pink);color:var(--ink);text-decoration:none;font-weight:800;font-size:18px;box-shadow:var(--shadow);
+      display:inline-flex;align-items:center;justify-content:center;padding:16px 26px;border:var(--line);
+      background:var(--red);color:#fff;text-decoration:none;font-weight:800;font-size:18px;box-shadow:6px 6px 0 #171717;
       transition:transform .12s ease, box-shadow .12s ease;
     }
-    .btn:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 #1f1a17}
-    .btn:active{transform:translate(4px,4px);box-shadow:2px 2px 0 #1f1a17}
-    .mini{font-size:15px;font-weight:800}
+    .btn:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 #171717}
+    .btn.alt{background:#fff;color:var(--ink)}
+    .burst{
+      position:absolute;right:26px;bottom:24px;width:150px;height:150px;background:var(--red);color:#fff;
+      display:flex;align-items:center;justify-content:center;text-align:center;font-family:"Bangers",cursive;
+      font-size:34px;line-height:.9;transform:rotate(10deg);border:4px solid #171717;
+      clip-path:polygon(50% 0%,61% 18%,80% 10%,72% 30%,95% 38%,75% 50%,95% 62%,72% 70%,80% 90%,61% 82%,50% 100%,39% 82%,20% 90%,28% 70%,5% 62%,25% 50%,5% 38%,28% 30%,20% 10%,39% 18%);
+      z-index:2;
+    }
 
-    .comic{padding:28px 0 10px}
-    .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:18px}
+    .hero-right{
+      border:var(--line);background:var(--blue);box-shadow:var(--shadow);padding:18px;position:relative;min-height:420px;
+      display:flex;flex-direction:column;
+    }
+    .hero-panel{
+      flex:1;border:4px solid #171717;background:#ddd;overflow:hidden;position:relative;min-height:320px;
+    }
+    .hero-panel .caption{
+      position:absolute;left:16px;top:16px;z-index:2;padding:10px 14px;border:3px solid #171717;background:#fff;
+      font-weight:800;font-size:14px;box-shadow:4px 4px 0 #171717;
+    }
+    .hero-note{
+      margin-top:14px;padding:14px 16px;border:3px solid #171717;background:var(--cream);font-weight:700;line-height:1.4;
+    }
+
+    .section{padding:18px 0 10px}
+    .section-head{
+      display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:18px;flex-wrap:wrap;
+    }
+    .section-head h2{
+      margin:0;font-family:"Bangers",cursive;font-size:clamp(42px,6vw,76px);line-height:.92;letter-spacing:.02em;
+    }
+    .section-head p{margin:0;max-width:540px;font-size:17px;line-height:1.5;font-weight:500}
+
+    .comic-grid{
+      display:grid;grid-template-columns:repeat(12,1fr);gap:20px;
+    }
     .panel{
-      position:relative;border:var(--line);border-radius:24px;overflow:hidden;background:#fff;box-shadow:var(--shadow);
-      min-height:320px;
+      grid-column:span 4;border:var(--line);background:#fff;box-shadow:var(--shadow);position:relative;overflow:hidden;
+      min-height:520px;
     }
-    .panel .art{position:absolute;inset:0}
-    .panel .art:after{
+    .panel .photo{position:absolute;inset:0}
+    .panel .photo:after{
       content:"";position:absolute;inset:0;
-      background:linear-gradient(180deg,rgba(0,0,0,.02),rgba(0,0,0,.12));
+      background:linear-gradient(180deg,rgba(0,0,0,.00) 45%, rgba(0,0,0,.18) 100%);
     }
-    .p1{grid-column:span 7;min-height:430px}
-    .p2{grid-column:span 5;min-height:430px;background:var(--blue)}
-    .p3{grid-column:span 5;min-height:360px}
-    .p4{grid-column:span 7;min-height:360px}
-    .bubble{
-      position:absolute;z-index:2;max-width:min(78%,420px);padding:16px 20px;background:#fff;border:var(--line);
-      border-radius:26px;font-size:clamp(18px,2.2vw,28px);line-height:1.2;font-weight:800;
-      box-shadow:4px 4px 0 rgba(31,26,23,.18);
+    .panel-no{
+      position:absolute;left:16px;top:16px;z-index:3;width:54px;height:54px;border:3px solid #171717;background:var(--yellow);
+      display:grid;place-items:center;font-family:"Bangers",cursive;font-size:32px;box-shadow:4px 4px 0 #171717;
     }
-    .bubble:after{
-      content:"";position:absolute;left:28px;bottom:-18px;width:24px;height:24px;background:#fff;
-      border-left:var(--line);border-bottom:var(--line);transform:skewX(-20deg) rotate(-25deg);
+    .speech{
+      position:absolute;z-index:3;left:18px;right:18px;bottom:18px;padding:16px 18px;border:4px solid #171717;background:#fff;
+      font-size:20px;line-height:1.25;font-weight:800;box-shadow:5px 5px 0 rgba(23,23,23,.18);
     }
-    .bubble.right:after{left:auto;right:34px;transform:skewX(20deg) rotate(25deg);border-left:0;border-right:var(--line)}
-    .bubble.top:after{top:-18px;bottom:auto;transform:skewX(-20deg) rotate(135deg)}
-    .p1 .bubble{left:24px;top:24px}
-    .p2 .bubble{left:24px;bottom:34px;background:var(--paper)}
-    .p3 .bubble{right:22px;top:22px;background:#fff7fb}
-    .p4 .bubble{left:24px;top:24px;max-width:min(78%,480px)}
+    .speech:before{
+      content:"";position:absolute;left:34px;top:-18px;width:24px;height:24px;background:#fff;
+      border-left:4px solid #171717;border-top:4px solid #171717;transform:rotate(45deg);
+    }
     .sfx{
-      position:absolute;z-index:2;font-family:"Bangers",cursive;line-height:.9;letter-spacing:.02em;
-      color:var(--coral);text-shadow:3px 3px 0 #fff, 5px 5px 0 var(--ink);transform:rotate(-8deg);
-      font-size:clamp(42px,6vw,78px);
+      position:absolute;z-index:3;right:18px;top:18px;font-family:"Bangers",cursive;font-size:58px;line-height:.85;
+      color:var(--red);text-shadow:3px 3px 0 #fff, 6px 6px 0 #171717;transform:rotate(-10deg);
     }
-    .p1 .sfx{right:24px;bottom:20px}
-    .p3 .sfx{left:18px;bottom:18px;color:var(--yellow);transform:rotate(7deg);font-size:clamp(38px,5vw,64px)}
-    .tag{
-      position:absolute;z-index:2;left:18px;top:18px;padding:8px 14px;background:var(--yellow);border:var(--line);
-      border-radius:12px;font-weight:800;font-size:14px;box-shadow:3px 3px 0 #1f1a17;
-    }
-    .panel.note{
-      display:flex;align-items:center;justify-content:center;padding:28px;background:var(--mint);min-height:220px;
-    }
-    .note-inner{max-width:760px;text-align:center}
-    .note-inner h2{margin:0;font-family:"Bangers",cursive;font-size:clamp(40px,6vw,72px);line-height:.95}
-    .note-inner p{margin:14px 0 0;font-size:20px;line-height:1.5;font-weight:700}
-    .p5{grid-column:span 12}
+    .panel.p2 .sfx{color:var(--blue)}
+    .panel.p3 .sfx{color:var(--yellow);text-shadow:3px 3px 0 #fff, 6px 6px 0 #171717}
 
-    .wish{
-      padding:20px 0 44px;
+    .story{
+      padding:26px 0 44px;
     }
-    .wish-card{
-      border:var(--line);border-radius:28px;background:#fff;box-shadow:var(--shadow);padding:28px;
-      display:grid;grid-template-columns:1.2fr .8fr;gap:20px;align-items:end;
+    .story-card{
+      border:var(--line);background:var(--cream);box-shadow:var(--shadow);padding:30px;
+      display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:center;
     }
-    .wish h2{margin:0;font-family:"Bangers",cursive;font-size:clamp(40px,5.5vw,72px);line-height:.95}
-    .wish p{margin:14px 0 0;font-size:19px;line-height:1.55;font-weight:700;max-width:680px}
-    .sign{
-      justify-self:end;align-self:center;background:var(--paper);border:var(--line);border-radius:20px;padding:18px 22px;
-      transform:rotate(-3deg);box-shadow:4px 4px 0 #1f1a17;font-weight:800;font-size:18px;line-height:1.4;
+    .story-card h2{margin:0;font-family:"Bangers",cursive;font-size:clamp(42px,6vw,82px);line-height:.9}
+    .story-card p{margin:14px 0 0;font-size:20px;line-height:1.55;font-weight:500;max-width:720px}
+    .stamp{
+      justify-self:end;padding:22px 24px;border:4px solid #171717;background:var(--yellow);transform:rotate(-4deg);
+      box-shadow:6px 6px 0 #171717;text-align:center;font-weight:800;font-size:18px;line-height:1.35;
     }
-    .sign span{display:block;font-family:"Bangers",cursive;font-size:34px;color:var(--coral);margin-top:6px}
+    .stamp b{display:block;font-family:"Bangers",cursive;font-size:42px;color:var(--red);margin-top:6px}
 
-    footer{padding:0 0 34px;font-size:14px;font-weight:700;color:#5a514b}
-    footer a{color:inherit}
-
-    @media (max-width:900px){
-      .p1,.p2,.p3,.p4{grid-column:span 12;min-height:360px}
-      .p1{min-height:420px}
-      .wish-card{grid-template-columns:1fr}
-      .sign{justify-self:start}
+    footer{padding:0 0 36px;font-size:14px;font-weight:600;color:#4a433d}
+    .foot{
+      border-top:3px solid rgba(23,23,23,.18);padding-top:18px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
     }
-    @media (max-width:600px){
+
+    @media (max-width:980px){
+      .hero-grid{grid-template-columns:1fr}
+      .hero-left,.hero-right{min-height:0}
+      .panel{grid-column:span 12;min-height:520px}
+      .story-card{grid-template-columns:1fr}
+      .stamp{justify-self:start}
+    }
+    @media (max-width:640px){
       .wrap{padding:0 14px}
-      .hero-card{padding:26px 20px;border-radius:22px}
-      .panel{border-radius:20px;min-height:300px}
-      .p1,.p2{min-height:340px}
-      .bubble{max-width:84%;padding:14px 16px}
+      .topbar{padding:12px 14px}
+      .brand{font-size:28px}
+      .top-pill{font-size:11px;padding:8px 10px}
+      .hero-left{padding:24px 18px}
+      .hero-text{font-size:17px}
       .btn{width:100%}
-      .hero-row{align-items:stretch}
-      .wish-card{padding:22px 18px}
+      .burst{width:110px;height:110px;font-size:26px;right:12px;bottom:12px}
+      .panel{min-height:430px}
+      .speech{font-size:17px}
+      .story-card{padding:22px 18px}
+      .story-card p{font-size:17px}
     }
   </style>
 </head>
 <body>
+  <div class="wrap top">
+    <div class="topbar">
+      <div class="brand">COMIC <span>GIFT</span></div>
+      <div class="top-pill">демо-сайт по ссылке</div>
+    </div>
+  </div>
+
   <div class="wrap hero">
-    <div class="badge">демо · сайт-комикс</div>
-    <div class="hero-card">
-      <p class="kicker">персональный подарок по ссылке</p>
-      <h1>С ДНЁМ<br>РОЖДЕНИЯ!</h1>
-      <p>Это пример сайта-поздравления в формате комикса. Вместо обычной открытки — маленькая история с вашими фото, шутками и тёплыми словами.</p>
-      <div class="hero-row">
-        <a class="btn" href="#comic">Читать комикс</a>
-        <div class="mini">листай вниз ↓</div>
+    <div class="hero-grid">
+      <div class="hero-left">
+        <div class="eyebrow">подарок в формате истории</div>
+        <h1>ТВОЙ<br><span class="red">КОМИКС-</span><br>ПОДАРОК!</h1>
+        <p class="hero-text">Сайт-поздравление в стиле комикса: ваши фото, ваши фразы и история, которую можно открыть по ссылке. Необычно, лично и очень запоминается.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#story">Смотреть историю</a>
+          <a class="btn alt" href="https://t.me/PreferredGifts_bot" target="_blank" rel="noopener">Хочу такой же</a>
+        </div>
+        <div class="burst">WOW!<br>GIFT</div>
+      </div>
+      <div class="hero-right">
+        <div class="hero-panel">
+          <div class="caption">ГЛАВНЫЙ ВЫПУСК</div>
+          <img src="slide1.jpg" alt="Комикс-подарок — главный кадр">
+        </div>
+        <div class="hero-note">3 кадра. 1 история. 1 ссылка, которую приятно открыть.</div>
       </div>
     </div>
   </div>
 
-  <div class="wrap comic" id="comic">
-    <div class="grid">
+  <div class="wrap section" id="story">
+    <div class="section-head">
+      <h2>ИСТОРИЯ В 3 КАДРАХ</h2>
+      <p>Здесь может быть ваша история: знакомство, поздравление, шутки, важные моменты — всё в формате комикса.</p>
+    </div>
+
+    <div class="comic-grid">
       <article class="panel p1">
-        <div class="art"><img src="p1.jpg" alt="Праздничные шарики" fetchpriority="high"></div>
-        <div class="tag">Глава 1</div>
-        <div class="bubble">Сегодня не обычный день…<br>Сегодня чей-то День рождения!</div>
-        <div class="sfx">WOW!</div>
+        <div class="photo"><img src="slide1.jpg" alt="Кадр 1 комикса"></div>
+        <div class="panel-no">1</div>
+        <div class="sfx">BOOM!</div>
+        <div class="speech">Всё началось с момента, который хочется помнить снова и снова.</div>
       </article>
 
       <article class="panel p2">
-        <div class="art"><img src="p2.jpg" alt="Праздничный торт со свечами" loading="lazy"></div>
-        <div class="tag">Глава 2</div>
-        <div class="bubble">План такой: торт, улыбки и одно очень важное желание.</div>
+        <div class="photo"><img src="slide2.jpg" alt="Кадр 2 комикса"></div>
+        <div class="panel-no">2</div>
+        <div class="sfx">WOW!</div>
+        <div class="speech">Потом были эмоции, улыбки и слова, которые говорят только от души.</div>
       </article>
 
       <article class="panel p3">
-        <div class="art"><img src="p3.jpg" alt="Праздничное конфетти" loading="lazy"></div>
-        <div class="bubble right">Официально разрешается:<br>сиять, смеяться и быть счастливой(ым)!</div>
+        <div class="photo"><img src="slide3.jpg" alt="Кадр 3 комикса"></div>
+        <div class="panel-no">3</div>
         <div class="sfx">YAY!</div>
-      </article>
-
-      <article class="panel p4">
-        <div class="art"><img src="p4.jpg" alt="Друзья празднуют вместе" loading="lazy"></div>
-        <div class="tag">Финал</div>
-        <div class="bubble">А ещё пусть рядом всегда будут люди, с которыми тепло и весело.</div>
-      </article>
-
-      <article class="panel note p5">
-        <div class="note-inner">
-          <h2>ЭТО МОГ БЫТЬ ВАШ КОМИКС</h2>
-          <p>Здесь могут быть ваши фото, ваши фразы, ваши шутки и любая история — романтичная, смешная или очень тёплая. Такой сайт открывается по ссылке с телефона.</p>
-        </div>
+        <div class="speech">И вот он — подарок, который можно пересматривать и улыбаться.</div>
       </article>
     </div>
   </div>
 
-  <div class="wrap wish">
-    <div class="wish-card">
+  <div class="wrap story">
+    <div class="story-card">
       <div>
-        <h2>С ДНЁМ РОЖДЕНИЯ!</h2>
-        <p>Пусть желания сбываются легко, мечты становятся планами, а каждый новый день приносит поводы улыбаться. Ты — повод для радости.</p>
+        <h2>СДЕЛАЕМ ВАШ КОМИКС</h2>
+        <p>Подставим ваши фото, напишем текст под ваш повод и соберём это в красивую страницу по ссылке. Можно сделать нежно, смешно, дерзко или по-супергеройски — как вы захотите.</p>
       </div>
-      <div class="sign">
-        Сделано с любовью
-        <span>♥ ♥ ♥</span>
+      <div class="stamp">
+        подарок по ссылке
+        <b>600 ₽</b>
       </div>
     </div>
   </div>
 
   <footer class="wrap">
-    Демо-страница для портфолио. Фото — стоковые (Unsplash). Хотите такой же комикс-подарок со своими фото и текстом? <a href="https://t.me/PreferredGifts_bot" target="_blank" rel="noopener">@PreferredGifts_bot</a>
+    <div class="foot">
+      <div>Демо-страница. Фото предоставлены заказчиком для примера.</div>
+      <div><a href="https://t.me/PreferredGifts_bot" target="_blank" rel="noopener">Заказать в @PreferredGifts_bot</a></div>
+    </div>
   </footer>
 </body>
 </html>
