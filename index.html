@@ -3,17 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>preferred gifts — сайты-поздравления, коллажи и карточки для WB / Ozon</title>
-<meta name="description" content="Персональный сайт-поздравление, подарок-сайт или интерактив «Предсказание 2027» — от 350 ₽, готово за 1 день. Коллаж из фото — 150 ₽. Инфографика и карточки для Wildberries и Ozon — от 500 ₽.">
+<title>preferred gifts — сайты-поздравления, интерактивы, коллажи и карточки для WB / Ozon</title>
+<meta name="description" content="Персональный сайт-поздравление, подарок-сайт или любой интерактив по ссылке — от 350 ₽, готово за 1 день. Коллаж из фото — 150 ₽. Инфографика и карточки для Wildberries и Ozon — 400 ₽/слайд, баннеры — от 300 ₽.">
 <meta name="theme-color" content="#e3ddd6">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%23e3ddd6'/%3E%3Cpath d='M12 3.2c.9 5.2 3.4 7.7 8.6 8.6-5.2.9-7.7 3.4-8.6 8.6-.9-5.2-3.4-7.7-8.6-8.6 5.2-.9 7.7-3.4 8.6-8.6z' fill='%232b2521'/%3E%3C/svg%3E">
-<meta property="og:title" content="preferred gifts — сайты-поздравления, коллажи и карточки для маркетплейсов">
-<meta property="og:description" content="Сайт-поздравление, подарок-сайт или интерактив «Предсказание 2027» — от 350 ₽. Коллаж из фото 150 ₽ и карточки для WB / Ozon.">
+<meta property="og:title" content="preferred gifts — сайты-поздравления, интерактивы, коллажи и карточки для маркетплейсов">
+<meta property="og:description" content="Сайт-поздравление, подарок-сайт или любой интерактив: «Предсказание 2027» — просто пример — от 350 ₽. Коллаж из фото 150 ₽, карточки для WB / Ozon от 400 ₽ за слайд.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://viliosiashh.github.io/preferred-gifts/images/demo-pink.jpg">
 <!--
   Все кнопки заказа ведут в Telegram-бот: https://t.me/PreferredGifts_bot
-  Демо: demo/index.html, pink-demo/index.html, 2027/index.html
+  Демо: pink-demo/index.html, 2027/index.html, comic-demo/index.html
 -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -150,8 +150,8 @@
   .hero-shot img{width:100%;height:auto}
   .hero-shot:hover,.hero-shot:focus-visible{z-index:6;box-shadow:0 30px 60px rgba(0,0,0,.55)}
   .hero-shot:focus-visible{outline:2px solid #fff;outline-offset:4px}
-  .hero-shot.shot-blue{width:clamp(170px,21vw,236px);left:2%;top:152px;transform:rotate(-8deg);z-index:1}
-  .hero-shot.shot-blue:hover{transform:rotate(0deg) translateY(-8px)}
+  .hero-shot.shot-comic{width:clamp(170px,21vw,236px);left:2%;top:118px;transform:rotate(-8deg);z-index:1}
+  .hero-shot.shot-comic:hover{transform:rotate(0deg) translateY(-8px)}
   .hero-shot.shot-2027{width:clamp(170px,21vw,236px);right:2%;top:64px;transform:rotate(7deg);z-index:2}
   .hero-shot.shot-2027:hover{transform:rotate(0deg) translateY(-8px)}
   .hero-shot.shot-pink{width:clamp(190px,23vw,258px);left:50%;top:122px;transform:translateX(-50%) rotate(-2deg);z-index:3}
@@ -214,7 +214,7 @@
   }
 
   /* ---------- works ---------- */
-  .works{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+  .works{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
   .work-card{display:block;text-decoration:none;color:inherit}
   .work-thumb{aspect-ratio:4/5;border-radius:22px;overflow:hidden;background:#d6ccc2;border:1px solid var(--line-2);box-shadow:0 16px 38px rgba(48,34,24,.08)}
   .work-thumb img{width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
@@ -334,13 +334,13 @@
     .hero-card{grid-template-columns:1fr;min-height:0}
     .hero-copy{padding:44px 40px 6px;max-width:none}
     .hero-stage{width:100%;max-width:560px;min-height:430px;margin:0 auto}
-    .hero-shot.shot-blue,.hero-shot.shot-2027{width:clamp(150px,27vw,220px)}
-    .hero-shot.shot-blue{top:96px}
+    .hero-shot.shot-comic,.hero-shot.shot-2027{width:clamp(150px,27vw,220px)}
+    .hero-shot.shot-comic{top:96px}
     .hero-shot.shot-2027{top:44px}
     .hero-shot.shot-pink{width:clamp(170px,30vw,240px);top:70px}
     .features{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:18px;padding:20px 12px}
     .feature:nth-child(3){border-left:0}
-    .tariffs,.services,.steps,.works,.wb-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .tariffs,.services,.steps,.wb-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
     .banner-copy{padding:40px 36px}
   }
   @media (max-width:640px){
@@ -361,8 +361,8 @@
     .hero-price{padding:9px 15px;font-size:14.5px}
     .hero-stage{min-height:360px}
     .hero-shot{border-radius:14px}
-    .hero-shot.shot-blue,.hero-shot.shot-2027{width:45%}
-    .hero-shot.shot-blue{left:1%;top:96px}
+    .hero-shot.shot-comic,.hero-shot.shot-2027{width:45%}
+    .hero-shot.shot-comic{left:1%;top:96px}
     .hero-shot.shot-2027{right:1%;top:34px}
     .hero-shot.shot-pink{width:52%;top:60px}
     .features{margin-top:14px;border-radius:22px;padding:18px 12px;gap:16px 0}
@@ -418,6 +418,7 @@
   <symbol id="i-photo" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="8.5" cy="10" r="1.5"/><path d="M21 15l-4.5-4.5L7 19"/></symbol>
   <symbol id="i-layout" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M9 9v11"/></symbol>
   <symbol id="i-megaphone" viewBox="0 0 24 24"><path d="M3 10v4l4 1 9 4V5L7 9l-4 1z"/><path d="M16 8.5a4 4 0 0 1 0 7"/><path d="M7 15v4h3"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M11 3l1.9 5.1L18 10l-5.1 1.9L11 17l-1.9-5.1L4 10l5.1-1.9L11 3z"/><path d="M18.5 14l.9 2.1 2.1.9-2.1.9-.9 2.1-.9-2.1-2.1-.9 2.1-.9.9-2.1z"/></symbol>
 </svg>
 
 <div class="topbar"><svg class="ico"><use href="#i-star"/></svg><span>Первый заказ — скидка 20% · готово за 1 день</span></div>
@@ -459,7 +460,7 @@
       <div class="hero-copy">
         <span class="hero-tag">сайты-подарки и интерактивы</span>
         <h1>Подарок, который открывается по ссылке</h1>
-        <p class="hero-text">Персональный сайт-поздравление или интерактив (например, «Предсказание на год») — с вашими фото, словами и музыкой. Любой формат и стиль. Готово за 1 день.</p>
+        <p class="hero-text">Персональный сайт-поздравление или интерактив с вашими фото, словами и музыкой. Формат и стиль — любые, а интерактив может быть не только предсказанием: тест, квиз, игра, послание. Готово за 1 день.</p>
         <div class="hero-actions">
           <a class="btn btn-light" href="https://t.me/PreferredGifts_bot" target="_blank" rel="noopener">Заказать в Telegram <svg class="ico"><use href="#i-arrow"/></svg></a>
           <a class="btn btn-glass" href="#raboty">Смотреть работы</a>
@@ -470,8 +471,8 @@
         </div>
       </div>
       <div class="hero-stage" aria-label="Наши работы">
-        <a class="hero-shot shot-blue" href="demo/index.html" target="_blank" rel="noopener" aria-label="Открыть работу: синий зимний сайт">
-          <img src="images/demo-blue.jpg" alt="Наша работа: сайт-поздравление с Новым годом в синем зимнем стиле" width="720" height="900" fetchpriority="high">
+        <a class="hero-shot shot-comic" href="comic-demo/index.html" target="_blank" rel="noopener" aria-label="Открыть работу: комикс-сайт">
+          <img src="images/demo-comic.jpg" alt="Наша работа: сайт-поздравление в стиле комикса" width="720" height="900" fetchpriority="high">
         </a>
         <a class="hero-shot shot-2027" href="2027/index.html" target="_blank" rel="noopener" aria-label="Открыть работу: предсказание на 2027 год">
           <img src="images/demo-2027.jpg" alt="Наша работа: интерактивное предсказание на 2027 год" width="720" height="900" loading="lazy">
@@ -495,24 +496,20 @@
     <div class="sec-head reveal">
       <div class="kicker">Наши работы</div>
       <h2>Сайты, которые уже можно открыть</h2>
-      <p>Это наши примеры сайтов-поздравлений — нажмите на любой, и он откроется целиком. В демо использованы стоковые фото и вымышленные имена, а на вашем сайте будут ваши фото, слова и музыка.</p>
+      <p>Это наши примеры сайтов-поздравлений — нажмите на любой, и он откроется целиком. «Предсказание 2027» — только один из вариантов интерактива: можем сделать любой. В демо использованы стоковые фото и вымышленные имена, а на вашем сайте будут ваши фото, слова и музыка.</p>
     </div>
     <div class="works">
       <a class="work-card reveal" href="pink-demo/index.html" target="_blank" rel="noopener">
         <div class="work-thumb"><img src="images/demo-pink.jpg" alt="Сайт-подарок на день рождения в нежно-розовом стиле" width="720" height="900" loading="lazy"></div>
         <div class="work-cap"><div><b>Нежно-розовый</b><small>день рождения · стиль MySpace 2006</small></div><span class="work-open">Открыть <svg class="ico"><use href="#i-arrow"/></svg></span></div>
       </a>
-      <a class="work-card reveal" href="demo/index.html" target="_blank" rel="noopener">
-        <div class="work-thumb"><img src="images/demo-blue.jpg" alt="Сайт-поздравление с Новым годом в синем зимнем стиле" width="720" height="900" loading="lazy"></div>
-        <div class="work-cap"><div><b>Синий зимний</b><small>Новый год · стиль MySpace 2006</small></div><span class="work-open">Открыть <svg class="ico"><use href="#i-arrow"/></svg></span></div>
-      </a>
       <a class="work-card reveal" href="2027/index.html" target="_blank" rel="noopener">
-        <div class="work-thumb"><img src="images/demo-2027.jpg" alt="Интерактивная страница-предсказание на 2027 год" width="720" height="900" loading="lazy"></div>
-        <div class="work-cap"><div><b>Предсказание 2027</b><small>интерактив · на заказ 350 ₽</small></div><span class="work-open">Открыть <svg class="ico"><use href="#i-arrow"/></svg></span></div>
+        <div class="work-thumb"><img src="images/demo-2027.jpg" alt="Интерактивная страница-предсказание на 2027 год — пример интерактива" width="720" height="900" loading="lazy"></div>
+        <div class="work-cap"><div><b>Предсказание 2027</b><small>пример интерактива · 350 ₽</small></div><span class="work-open">Открыть <svg class="ico"><use href="#i-arrow"/></svg></span></div>
       </a>
       <a class="work-card reveal" href="comic-demo/index.html" target="_blank" rel="noopener">
-        <div class="work-thumb"><img src="images/demo-comic.jpg" alt="Сайт-поздравление в формате комикса" width="720" height="900" loading="lazy"></div>
-        <div class="work-cap"><div><b>Комикс</b><small>история-поздравление · по ссылке</small></div><span class="work-open">Открыть <svg class="ico"><use href="#i-arrow"/></svg></span></div>
+        <div class="work-thumb"><img src="images/demo-comic.jpg" alt="Сайт-поздравление в стиле комикса — пример подарка-сайта" width="720" height="900" loading="lazy"></div>
+        <div class="work-cap"><div><b>Комикс</b><small>сайт-подарок · 600 ₽</small></div><span class="work-open">Открыть <svg class="ico"><use href="#i-arrow"/></svg></span></div>
       </a>
     </div>
     <p class="note">Хотите такой же сайт, но со своими фото, именами и словами? Напишите в <a href="https://t.me/PreferredGifts_bot" target="_blank" rel="noopener">Telegram-бот</a> — соберу под ваш повод и стиль.</p>
@@ -523,7 +520,7 @@
     <div class="sec-head reveal">
       <div class="kicker">Цены</div>
       <h2>Сайт-поздравление под ключ</h2>
-      <p>Персональная страница-подарок или интерактив с вашими фото, текстом и музыкой. Открывается по ссылке с телефона и компьютера. Формат и стиль подберу под повод: нежный, яркий, минимализм, ретро (например, MySpace 2006), комикс, предсказание — любой.</p>
+      <p>Персональная страница-подарок или интерактив с вашими фото, текстом и музыкой. Открывается по ссылке с телефона и компьютера. Формат и стиль подберу под повод: нежный, яркий, минимализм, ретро (например, MySpace 2006), комикс — любой. А интерактив может быть не только предсказанием: тест, квиз, игра, послание — что захотите.</p>
     </div>
 
     <div class="tariffs">
@@ -554,13 +551,13 @@
       </div>
 
       <div class="tariff reveal">
-        <h3>Предсказание 2027</h3>
-        <p class="t-sub">интерактив по ссылке</p>
+        <h3>Интерактив по ссылке</h3>
+        <p class="t-sub">«Предсказание 2027» — просто пример. Можем сделать любой интерактив!</p>
         <div class="price">350 ₽</div>
         <ul>
-          <li><svg class="ico"><use href="#i-check"/></svg>Интерактивная страница-предсказание</li>
-          <li><svg class="ico"><use href="#i-check"/></svg>Можем сделать любой интерактив, какой захотите</li>
-          <li><svg class="ico"><use href="#i-check"/></svg>Ваши тексты и пожелания</li>
+          <li><svg class="ico"><use href="#i-check"/></svg>Любой интерактив: тест, квиз, игра, послание, предсказание</li>
+          <li><svg class="ico"><use href="#i-check"/></svg>«Предсказание 2027» — один из примеров</li>
+          <li><svg class="ico"><use href="#i-check"/></svg>Ваши тексты, пожелания и фото</li>
           <li><svg class="ico"><use href="#i-check"/></svg>Ссылка на сайт</li>
         </ul>
         <a class="btn btn-outline" href="https://t.me/PreferredGifts_bot" target="_blank" rel="noopener">Заказать <svg class="ico"><use href="#i-arrow"/></svg></a>
@@ -595,7 +592,7 @@
     <div class="sec-head reveal">
       <div class="kicker">Маркетплейсы</div>
       <h2>Карточки товаров<br>для Wildberries и Ozon</h2>
-      <p>Делаю визуал, который продаёт: главное фото с крупным оффером, выгодами и УТП, а также комплект 5–7 слайдов (сценарий, выгоды, характеристики, доверие). Срок — 1–2 дня.</p>
+      <p>Делаю визуал, который продаёт: главное фото с крупным оффером, выгодами и УТП, а также комплект 5–7 слайдов (сценарий, выгоды, характеристики, доверие). Срок — 1–2 дня. Инфографика и слайды — 400 ₽ за слайд, баннеры и обложки — от 300 ₽.</p>
     </div>
         <div class="services two">
       <div class="service reveal">
@@ -696,7 +693,7 @@
       </details>
       <details class="reveal">
         <summary>Чем отличаются форматы?</summary>
-        <p>«Открытка» (400 ₽) — 4 фото и ваши пожелания: текст, стиль, мелодия. «Подарок-сайт» (600 ₽) — 10 фото с подписями, музыка и другие ваши пожелания. «Предсказание 2027» (350 ₽) — интерактивная страница-предсказание (или любой другой интерактив, какой захотите) по ссылке.</p>
+        <p>«Открытка» (400 ₽) — 4 фото и ваши пожелания: текст, стиль, мелодия. «Подарок-сайт» (600 ₽) — 10 фото с подписями, музыка и другие ваши пожелания; в таком формате сделан наш «Комикс». «Интерактив по ссылке» (350 ₽) — «Предсказание 2027» это просто пример: можем сделать любой интерактив — тест, квиз, игру, послание, предсказание.</p>
       </details>
       <details class="reveal">
         <summary>Сколько ждать?</summary>
@@ -721,7 +718,7 @@
     <span class="foot-links">
       <a href="https://t.me/PreferredGifts_bot" target="_blank" rel="noopener">Telegram-бот</a>
       <a href="#raboty">Работы</a>
-      <a href="demo/index.html" target="_blank" rel="noopener">Демо</a>
+      <a href="comic-demo/index.html" target="_blank" rel="noopener">Комикс</a>
       <a href="2027/index.html" target="_blank" rel="noopener">Предсказание 2027</a>
     </span>
   </div>
